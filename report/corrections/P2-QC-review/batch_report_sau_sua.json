@@ -1,0 +1,50 @@
+[
+  {
+    "lot": "lo1",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo2",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo3",
+    "flag": true,
+    "type": "L-YAW",
+    "evidence": {
+      "cyclist_vs_car8m_pairs": 16,
+      "opposite_gt135_count": 6,
+      "opposite_rate": 0.375,
+      "sample_boxes": [
+        "s01f33:p6(165deg)",
+        "s01f33:p23(154deg)",
+        "s03f14:p17(177deg)",
+        "s03f14:p25(177deg)",
+        "s03f45:p3(176deg)"
+      ]
+    },
+    "rule": "batch_rule_yaw"
+  },
+  {
+    "lot": "lo4",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo5",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  },
+  {
+    "lot": "lo6",
+    "flag": false,
+    "type": "L-NONE",
+    "evidence": {}
+  }
+]

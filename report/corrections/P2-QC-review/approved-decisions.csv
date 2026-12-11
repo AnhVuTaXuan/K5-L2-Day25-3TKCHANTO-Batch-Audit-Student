@@ -1,0 +1,5 @@
+lot,frame,source_box_id,pp_id,class,action,status,decision_source,code,level,note
+lo3,s05f24,p18,432,Car,DROP,REMOVED_USER_APPROVED,"Minh chat: ca 1 sai, 2 sai, 3 sai 4 sai, bo nhan di nhe",,,"Deletion approved; no E4/E6 or severity inferred from this instruction. T6 decision, no new T4 opening."
+lo6,s01f43,p30,296,Car,DROP,REMOVED_USER_APPROVED,"Minh chat: ca 1 sai, 2 sai, 3 sai 4 sai, bo nhan di nhe",,,"Deletion approved; no E4/E6 or severity inferred from this instruction. T6 decision, no new T4 opening."
+lo6,s01f43,p35,34,Cyclist,DROP,REMOVED_USER_APPROVED,"Minh chat: ca 1 sai, 2 sai, 3 sai 4 sai, bo nhan di nhe",,,"Deletion approved; no E4/E6 or severity inferred from this instruction. T6 decision, no new T4 opening."
+lo6,s01f56,p33,433,Car,DROP,REMOVED_USER_APPROVED,"Minh chat: ca 1 sai, 2 sai, 3 sai 4 sai, bo nhan di nhe",,,"Deletion approved; no E4/E6 or severity inferred from this instruction. T6 decision, no new T4 opening."

@@ -8,3 +8,5 @@ P3 (Văn, 03058) cũng uỷ quyền AI xem camera/LiDAR và thực hiện phần
 
 
 Sau khi nhận main d84b816, phần P2 còn kiểm độc lập số liệu192box lo6 và chấm21dòngQC lo3/lo4 bằng camera nguồn,phép chiếu cuboid/calibration và Top/Side điểm thô local. Mọi pixel nguồn giữ nguyên;hình chẩn đoán chỉ thêm lớp đồ thị tính từ tọa độ trong local. Không ghi đây là21lượt UI CVAT hoặc phán quyết cuối. Quy tắc kiểm canonical sample/hash và bảo toàn phần chấm P3 đã được đối chiếu;khai báo lặp ở các file P3 được gom về đây,không đổi quan sát,mã/mức hoặc nhận người khác đã tự xem.
+
+P2 tiếp tục rà đính chính sau fe079d5: kiểm 20 box QC lo4/lo6 trên nhãn cuối và 14 box mới sau bốn phép xóa Minh duyệt. Mọi quan sát mới dùng ảnh nguồn với phép chiếu calib và Top/Side điểm thô local; không phải lượt UI CVAT. Nhận xét được chuyển sang mẫu mới chỉ khi cùng pp_id và nội dung box không đổi, không tính là quan sát trực quan mới. Bốn ca A/B/C/D còn chờ Minh trả lời cụ thể; không tự duyệt xóa hoặc gán OK. Bộ đính chính nằm riêng tại report/corrections/P2-QC-review, giữ nguyên tag và file nộp cũ. Ảnh/điểm chỉ ở local; một khai báo AI tập trung trong file này.
