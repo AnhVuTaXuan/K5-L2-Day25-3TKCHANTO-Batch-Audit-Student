@@ -44,3 +44,5 @@ Cách rút box: Ở Vòng 2, ưu tiên chọn 2–3 box bị script gắn cờ n
 - (Chưa có thay đổi; nếu phát sinh sau 15:00 ghi theo dạng: `thay đổi <hh:mm>: <nội dung> vì <lý do>`)
 
 - thay đổi 16:20 GMT+7 ngày 11/12/2026: theo yêu cầu Minh tái kiểm 2 ca PENDING lo2 và xác minh L-XY lo1 độc lập, P2 phát sinh 5 lượt (2 mở lại lo2, 3 Car lo1 ngoài vùng cảm biến ở 3 frame khác). Tổng lượt P2 đã ghi là 12 (lo1=7, lo2=5), không xóa 7 lượt trước. Cần P1 gộp các lượt P1/P3 để tính ngân sách thật. Nếu 6 lượt dự phòng ban đầu chưa dùng thì 5 lượt này dùng 5/6 dự phòng chung, tổng cơ sở T4 từ34 lên39; chỉ còn1 lượt dự phòng cho kế hoạch đó. Không coi riêng log P2 là tổng ngân sách nhóm. Phép dịch thử chỉ đo bằng script/local, chưa mở box sau sửa, không tính thành vòng3 đã hoàn tất.
+
+- cập nhật ngày11/12/2026: P2 kiểm chéo2box lo5 trong phân bổ vòng3 gốc bằng camera/điểm local vì Browser Use mất kết nối; chưa mở UI CVAT. Bảo thủ ghi2dòng opened=Y,pass=3,fixed=N và nêu phương pháp. Tổng P2 từ12→14, không thêm dự phòng ngoài5lượt đã ghi; cần gộp P1/P3 để kiểm tổng40. Nếu phải mở lại UI,cần tính thêm lượt trước khi thực hiện. lo6 sau sửa/QC chưa thực hiện vì thiếu nhãn cuối.

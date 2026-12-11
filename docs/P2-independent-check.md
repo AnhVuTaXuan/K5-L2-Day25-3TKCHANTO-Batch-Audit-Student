@@ -1,5 +1,6 @@
 # P2 — kiểm tra độc lập trên máy Minh
 
+> Cập nhật hiện hành: [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện14sự kiện; hai PENDING lo2 đã phân loại. Hai lượt lo5 kiểm bằng file local, chưa mở UI CVAT. Các trạng thái khác bên dưới là lịch sử.
 > Đây là biên bản lượt đầu. Kết quả tái kiểm mới nhất ở [P2-recheck-results.md](P2-recheck-results.md): Pedestrian đã OK, L-XY có bằng chứng3Car; chỉ Truck còn chờ chính sách ego. Tổng lượt P2 hiện12.
 
 ## Phạm vi và người thực hiện

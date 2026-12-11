@@ -1,5 +1,6 @@
 # P2 — phần chuẩn bị và bằng chứng cho nhóm Day 25
 
+> Cập nhật hiện hành: [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện14sự kiện; hai PENDING lo2 đã phân loại. Hai lượt lo5 kiểm bằng file local, chưa mở UI CVAT. Các trạng thái khác bên dưới là lịch sử.
 ## Việc đã làm
 
 - Máy P2 đã có hai task gốc lo3/lo4, owner và assignee ongbin123; task/job 46/45 và 47/46. 183 và 170 cuboid, hình học/pp_id khớp nguồn; 6 frame/task và 7 camera/frame.

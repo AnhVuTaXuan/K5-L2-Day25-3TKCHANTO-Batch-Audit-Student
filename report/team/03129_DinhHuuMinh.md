@@ -1,59 +1,30 @@
-# Phiếu cá nhân · Day 25 · P2
+# Phiếu cá nhân Day25 — Đinh Hữu Minh
 
-- Nhóm: 3TKCHANTO. Thành viên: Đinh Hữu Minh. MSSV đầy đủ: 2A202603129; mã nộp bài theo TEAM/Coach: 03129. Mã vai: P2.
-- Phần việc: giữ task gốc lo3–lo4; đọc script lo3–lo4 ở vòng 1; mở lo1–lo2 ở vòng 2; xác minh lo5–lo6 ở vòng 3; QC lo3–lo4; đóng góp TK-1 và điểm yếu Day 24.
-- **Trạng thái: bản nháp T4, chưa đủ điều kiện nộp cuối.** Đã nhận bản chốt P1 (commit 05a7f6e): kế hoạch, script, batch_report, flags và kết quả T1. TEAM dùng 5 số cuối MSSV; bộ kiểm git_gate/tests giữ nguyên bản đề. Các số liệu bên dưới phân biệt rõ báo cáo P1, phép đo local và quan sát chưa thực hiện. Đã có12lượt AI hỗ trợ P2 trên bản sao local: Pedestrian lo2 đã OK theo vỉa hè, L-XY xác minh trên3Car, Truck lo2 được chốt E4 chinh sau khi Minh xác nhận ego được phép gán nhãn; chưa có xác minh sau sửa/QC hoặc đáp án T7. Các kết quả ban đầu phía dưới là lịch sử, mục tái kiểm mới nhất được ưu tiên.
+Nhóm 3TKCHANTO; vai P2; mã nộp 03129; MSSV đầy đủ 2A202603129. Bản cập nhật ngày 11/12/2026, có AI hỗ trợ theo cho phép Coach do Minh xác nhận. Chưa hoàn tất nộp cuối: còn bản sau sửa lo6, QC lo3/lo4 và đối chiếu T7. Các nhận xét trực quan dưới đây do AI thực hiện, không thay lời xác nhận Minh/P1/P3 đã trực tiếp xem.
 
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
 | --- | --- | --- | --- |
-| T1 · Frame đo mốc đối chiếu | Theo báo cáo nhóm P1, frame s03f50: sửa pre-label tiết kiệm 60,0% công so vẽ mới; chưa coi đây là thao tác trực quan do tôi thực hiện. | ket-qua/prelabel_report.md: giữ 7, sửa 1, xóa 3, thêm 3; công 4,4 so vẽ mới 11. So Day24 v1: công từ 7,0 trước sửa xuống 4,6 sau sửa. | Khi trình bày, dẫn đúng nguồn nhóm/P1 và phân biệt công sửa với độ chính xác nhãn. |
-| Lô của tôi ở vòng 1 | lo3: nghi L-YAW, chưa xác nhận; lo4: nghi L-SIZE trên Car. | Đã tái tính local: lo3 có 183 box, gồm 38 Cyclist; 7/17 Cyclist đủ điều kiện so hướng với Car gần trong 8 m lệch >135°, tương ứng 41,2%. lo4 có 170 box, gồm 135 Car; trung vị Car 3,5398 × 1,4863 × 1,2741 m; 0/135 Car nằm trọn Bảng 4.3; 48/135 = 35,6% bị E3 theo starter vì rule_size dùng cận bảng nới ±15%. Đây là số liệu script, chưa phải quan sát CVAT của tôi. | Đã đối chiếu batch_report của P1 tại 05a7f6e; nhận mô tả camera từ P3 cho lo3 và xác nhận co nhỏ Car của lo4. Không tự xoay Cyclist theo Car bên cạnh. |
-| Lô của tôi ở vòng 2 | AI hỗ trợ P2 đã xác minh L-XY trên3Car ngoài vùng cảm biến; Pedestrian lo2 p10 được chốt OK theo mặt vỉa hè; Truck p26 là E4 chinh (xe con/SUV ego bị gán Truck), theo quy định ego Minh vừa xác nhận. | 12lượt P2 gồm7gốc+5phát sinh. Car lo1 s01f59:p10/s03f49:p39/s04f15:p22 cùng cần dịch thử(-0,4;+0,3)m; toàn212box ngoài3m tăng điểm56,1%. Cam08 xác nhận người đứng vỉa hè, base−mặt đỡ+0,2217m. | Duyệt ứng viên dịch riêngCar (script L-NONE), kiểm2box khác sau sửa và QC; không nhận bản dịch toànlô vì phát sinh cờL-Z. Đề nghị đổi class Truck→Car sau duyệt, không xóa ego; chưa thực hiện sửa. |
-| Lô của tôi ở vòng 3 | Kế hoạch: kiểm bản lo6 sau sửa và kiểm chéo lo5; chưa xác minh thành công. | Đã tái tính lo6 gốc: 192 box; trung vị base−ground_z Car +0,51785 m (117 ca đo ground), Cyclist +0,55467 m (56 ca). lo5 có 182 box; hai ca dự kiến s01f40:p29 và s02f33:p11 có offset +0,447/+0,395 m, cần xem địa hình. | Dùng đúng lo6_fixed.json và ít nhất 2 box khác dùng sửa; chưa nhận bản sửa nên chưa ghi kết quả sau sửa. Với lo5, phân biệt đường dốc/vỉa hè và lệch thật trước khi ghi E2 hoặc kết luận cả lô. |
-| Một cảnh báo của script mà tôi cho là nhầm | Cờ độ cao lo2 s03f33:p10 không đủ để kết luận E2; sau tái kiểm chốt OK theo mặt đỡ thấy được. | Ground ring4m cho offset+0,4807m nhưng camera08 có người đứng vỉa hè; lớp nền đỡ gần chân median−1,4518m, base−1,2301m, chênh+0,2217m<0,3m. | Không dùng mặt đường thấp hơn thay mặt đứng của người; không suy một ca này bác bỏ mọi E2. Cảnh báo yaw lo3 vẫn chờ kiểm riêng. |
-| Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | Chưa có trường hợp thực tế được ghi nhận. | Chưa có mô tả trước/sau cho một box cụ thể. | Điền một box thực: lô, frame, pN và pp_id, vì sao định giữ, bằng chứng khiến đổi ý, mã E, mức độ và phép sửa. Không dùng box dự kiến thay cho ca đã xem. |
+| T1 · Frame đo mốc đối chiếu | Theo báo cáo P1, sửa pre-label tiết kiệm 60% công so vẽ mới. | s03f50: giữ7/sửa1/xóa3/thêm3; công4,4 so vẽ11; so Day24v1 là7,0 trước và4,6 sau sửa. Đã kiểm số học, chưa có snapshot để xác minh độc lập các thao tác. | Dẫn ket-qua/prelabel_report.md đúng nguồn P1; không đổi công sửa thành độ chính xác. |
+| Lô của tôi ở vòng 1 | lo3 nghi L-YAW; lo4 nghi L-SIZE riêng Car. Đã tái lập báo cáo P1. | lo3:183box,38Cyclist;7/17 cặp hợp lệ lệch>135°=41,2%. lo4:170box,135Car; median LWH3,5398×1,4863×1,2741m;0/135 trong bảng,48/135 cờ E3 starter nới15%. | Camera kiểm hướng Cyclist, nhiều Car để phân biệt co nhỏ thật và cảnh báo; chưa có kết luận trực quan P3 được bàn giao. |
+| Lô của tôi ở vòng 2 | lo1 có bằng chứng L-XY trên3Car/3frame; lo2 hai ca PENDING đã phân loại. | Car lo1 dịch thử(-0,4;+0,3)m khớp footprint hơn; Pedestrian lo2 s03f33:p10 OK theo vỉa hè, lệch mặt đỡ+0,2217m; s05f28:p26 E4 chinh, ego Car/SUV gán Truck. | Duyệt ứng viên sửa riêngCar và class ego; kiểm box khác sau sửa và QC từ nhãn cuối. Không xóa ego vì Coach cho phép gán nhãn. |
+| Lô của tôi ở vòng 3 | lo5 có hai lỗi lẻ E6/E8. lo6 chưa xác minh sau sửa vì thiếu lo6_fixed.json. | lo5 s01f40:p29 là thân cây gán Pedestrian (E6chinh); s02f33:p11 Car bị hàng rào che nhưng occluded mặc định False (E8nhe). Đã xem camera local+điểm do Browser mất kết nối, chưa mở UI CVAT. lo6 gốc median base−ground Car+0,51785m/Cyclist+0,55467m. | Xem lo6 bản cuối trên2box khác dùng chẩn đoán; không gán kết quả bản gốc thành sau sửa. Xác nhận hai ca lo5 trên UI nếu Coach yêu cầu. |
+| Một cảnh báo của script mà tôi cho là nhầm | Ring-ground lo2 s03f33:p10 không đủ kết luận E2; ca này OK theo mặt đỡ thật. | Ring4m cho+0,4807m; camera08 cho người đứng vỉa hè. 11điểm lớp đỡ median z=-1,4518m, đáy=-1,2301m, chênh+0,2217m<0,3m. | Dùng đúng mặt đứng, không mặt đường thấp hơn; không suy bác bỏ mọi E2. |
+| Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | Trong rà soát có AI hỗ trợ, lo5 s01f40:p29 chuyển từ ca nghi nền cao sang đề nghị bỏ box ma; chưa ghi đây là quyết định cá nhân Minh đã duyệt. | Chỉ nhìn kích thước gần người và điểm dày có thể giữ; camera07 tâm chiếu(977,527) là cây và cột điểm tiếp tục vượt đỉnh box, nên E6chinh. | Minh xác nhận nhận xét này trước khi dùng ngôi tôi khi trình bày; bản đề xuất xóa đã có local, chưa áp chính thức. |
 
-Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: **Chưa có đáp án T7.** Tôi còn phân vân liệu dấu hiệu L-YAW của lo3 có phải xe đi ngược chiều hợp lệ. Sau khi nhận đáp án Coach, tôi sẽ ghi kết luận trước, đáp án, điều giữ/đổi và bằng chứng số. Chưa có quyết định cá nhân đã đổi để đưa vào slide 4.
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: **chưa có đáp án T7 để đối chiếu**. Trước T7, cần kiểm hướng thật lo3 và nguồn mặt đỡ trước khi kết luận L-YAW/L-Z. Bài học đã có bằng chứng: nhiều điểm trong box không bảo đảm đúng đối tượng (cây lo5); chỉ số ring-ground không tự chứng minh box treo. Khi có đáp án Coach, ghi riêng kết luận trước/đáp án/điều giữ hoặc đổi và số liệu vào slide4; không sửa diagnosis đã khóa.
 
 ## Exit ticket
 
-**1. Lỗi cả lô khác lỗi một box thế nào?**
+**1. Lỗi cả lô khác lỗi một box thế nào?** Một box có thể E6 như cây lo5 p29; không đủ quy cả class. L-XY của lo1 có3Car ở3frame cùng hướng lệch, phép dịch thử(-0,4;+0,3)m (norm0,5m); bỏ7box trong3m quanh cảm biến, script vẫn tăng điểm footprint25442→39715 (+56,1%) trên212box. Đây là bằng chứng hệ thống kết hợp mẫu trực quan; phạm vi trực quan xác nhận là Car, không phải mọi220box.
 
-Lỗi một box là sai lệch riêng của một đối tượng (ví dụ E3: sai kích thước); lỗi cả lô là sai lệch có hệ thống lặp trên nhiều box trong một class hoặc toàn lô. Ví dụ nghi vấn L-SIZE trên Car của lo4: đã tái tính JSON gốc, 135 Car có trung vị dài × rộng × cao 3,5398 × 1,4863 × 1,2741 m, thấp hơn các cận dưới Car của Bảng 4.3 là 3,8 × 1,7 × 1,4 m; 0/135 nằm trọn cả ba khoảng. Cyclist có 29/30 trong bảng. Cần quan sát nhiều Car ở các frame và đối chiếu các lô khác trước khi xác nhận lỗi cả lô. Số liệu script chưa thay thế bằng chứng mở CVAT.
+**2. Bằng chứng giữ hay hoàn tác sau sửa?** Ứng viên lo1 dịch riêng142Car cho script L-NONE, tổng flags6lô516→511 và78box lớp khác không đổi. Bản dịch toàn220box làm xuất hiện L-Z Cyclist median+0,312m nên chưa chấp nhận. Các số là thử local, chưa nghiệm thu. Cần ít nhất2Car khác dùng chẩn đoán, ví dụ s04f15:p17/s05f39:p18, xác minh BEV/camera sau sửa rồi QC đúng hash; nếu ôm vật kém hoặc có lỗi mới thì hoàn tác. Phần P2 phải tương tự kiểm lo6 trên2box khác (dự kiến s01f56:p28/s03f57:p30) khi có bản sửa thật.
 
-**2. Sau sửa, bằng chứng nào để giữ hay hoàn tác?**
+**3. Lô sau sửa chỉ còn7box đủ QC?** Chọn Hold vì ít hơn8box tối thiểu/lô. QC cả7box trong50m, bù lô khác để tổng60 nếu có đủ; nếu tổng6lô<60 thì xem hết và ghi số thật. Ghi qc_shortfall và root_cause có bằng chứng trong diagnosis.json, giải thích seed3TKCHANTO/số mẫu trong decision.md; final_file phải trỏ đúng nhãn cuối. Giữ Hold đến nộp; không sửa diagnosis đã khóa sauT7.
 
-Giữ phép sửa khi chỉ số mục tiêu cải thiện, không tạo sai lệch mới và ít nhất 2 box khác với các box dùng chẩn đoán xác nhận hình học phù hợp. Ví dụ lo1: báo cáo P1 ghi dịch thử dx=-0,4 m, dy=+0,3 m làm tổng số điểm trên mặt đất trong box tăng từ 30 678 lên 45 707, tức (45 707/30 678−1)×100 ≈ 49,0%. Đây là kết quả thử do nhóm bàn giao, chưa đủ để tôi xác nhận đã sửa thành công. Người vòng 3 của lo1 là P3, cần kiểm BEV trên các box khác như s04f15:p17 và s05f39:p18. Phần tôi xác minh lo6 phải bổ sung trung vị base−ground_z sau sửa so với trước +0,518 m (Car), +0,555 m (Cyclist), cùng side view của s01f56:p28 và s03f57:p30. Nếu độ lệch tăng hoặc box xuyên đất/bao vật kém hơn thì hoàn tác, ghi tham số và chỉ số vào fix_log.csv rồi tái kiểm.
+## Đóng góp và trạng thái bàn giao
 
-**3. Nếu lô sau sửa chỉ còn 7 box đủ điều kiện QC?**
-
-Chọn **Hold** vì 7 < 8 box tối thiểu mỗi lô. QC toàn bộ 7 box trong bán kính ngang 50 m, bù mẫu từ các lô khác để đủ 60 nếu còn dữ liệu; nếu tổng số đủ điều kiện của cả 6 lô dưới 60 thì xem hết và ghi số thực tế vào decision.md. Ghi Hold và `qc_shortfall: "Còn 7 box trong bán kính 50 m sau sửa"` trong mục lô tương ứng ở ket-qua/diagnosis.json; thêm nguyên nhân gốc phù hợp bằng chứng, chẳng hạn quy trình nếu thiếu mẫu do quy trình. Ghi seed 3TKCHANTO và lý do trong decision.md. Giữ Hold đến lúc nộp. Nếu có sửa, final_file trỏ đúng loN_fixed.json. Không sửa diagnosis.json đã khóa sau T7.
-
-## Dữ liệu cần bổ sung trước khi nộp
-
-Báo cáo sau sửa; các dòng audit P2 thực tế; QC lo3 và lo4 trên đúng phiên bản cuối; 1–2 mô tả camera/3D lo1 cho TK-1; một box đã đổi ý; đáp án T7 và câu tự đối chiếu. Chỉ đổi nhãn trạng thái thành hoàn chỉnh sau khi bổ sung các bằng chứng này.
-
-## Điểm yếu Day24 đóng góp cho T5
-
-Đã đọc `C:/VinUni/lab24/K5-L23-Day24-NhungAnhChang3Chan-Cuboid-Chain-Student/ket-qua/audit_log_r2.csv`: 17 dòng có mã gồm 14 E8, 1 E4, 1 E6, 1 E5; cột `co_bi_script_co` đều là `khong`. Riêng E8 là 0/14 ca được script bắt theo audit. Một ví dụ ghi Minh kiểm là Day24 L2 s01f44, box 7379 Car: vật xa bị xe gần che, đổi occluded 0→1, mức nhe. Không suy những số này thành tỷ lệ lỗi toàn bộ nhãn hoặc độ chính xác Gold; không trộn ID Day24 với pp_id Day25.
-
-Bài học áp dụng Day25: dùng camera để xác nhận che khuất và hướng thật, giữ cảnh báo script ở mức giả thuyết cho đến khi có quan sát. Danh sách và bằng chứng số để P1 tổng hợp ở [docs/P2-handoff.md](../../docs/P2-handoff.md).
-
-
-## Cập nhật bàn giao bằng Browser Use
-
-Đã kiểm metadata hai task trên giao diện browser tích hợp, lưu hướng dẫn kiểm trực tiếp trong Task description/Annotation guide của lo3 và lo4; không điều khiển desktop. Nhãn gốc và trạng thái job chưa được đánh dấu hoàn tất. Hồ sơ nhóm TEAM đã điền; số liệu và danh sách ca chia sẻ ở [P2-numeric-review](../../docs/P2-numeric-review.md), đóng góp TK-1 ở [bản nháp](../../docs/P2-TK1-draft.md). Chưa coi các thao tác chuẩn bị này là lượt mở box hoặc QC đã đạt.
-
-## Bàn giao mới của P1
-
-Đã đồng bộ đến 05a7f6e và đổi tên báo cáo theo 03129; MSSV đầy đủ vẫn giữ trong thông tin cá nhân. P1 đã khôi phục labkit/git_gate.py và tests/test_final_submission.py nguyên bản đề theo quy ước Coach dùng 5 số cuối. Vòng 2 chỉ xem/ghi bằng chứng: pass=2, reviewer=P2, opened=Y, fixed=N. Không ghi người khác đã kiểm nếu chưa có xác nhận thật.
-
-## Kiểm tra độc lập khi không ngồi máy P1
-
-Chi tiết tại [P2-independent-check](../../docs/P2-independent-check.md): bản sao lo1 task48/job47 và lo2 task49/job48; 57 test đạt; batch_report và 516 flags của P1 khớp chạy lại. Log 7 lượt AI hỗ trợ P2 đã ghi nguồn bản sao và trạng thái chờ Minh duyệt. Hai dòng còn PENDING, chưa có QC hoặc kết luận sau sửa. Không thay lịch sử ai thực hiện hoặc coi các ca chưa chắc là OK.
-
-## Lượt tái kiểm mới nhất
-
-Xem [P2-recheck-results](../../docs/P2-recheck-results.md). Số lượt P2 hiện12; còn1ca Truck chờ quy định ego. Đã có bằng chứng L-XY ở3Car; hai bản dịch thử chỉ nằm local, chưa nghiệm thu sau sửa/QC. Phần trước mô tả lịch sử ban đầu, kết quả trong mục này là cập nhật mới nhất.
-
-**Cập nhật cuối lượt:** hai ca PENDING đã phân loại (Pedestrian OK; ego Truck E4 chinh). 12dòng audit có code/level hợp lệ. Phân loại này do AI hỗ trợ P2, chưa thay cho xác nhận trực tiếp của Minh hoặc nghiệm thu QC cả lô.
+- Task gốc lo3/lo4 trên máy Minh:46/job45 và47/job46, ongbin123; 183/170box khớp nguồn,6frame và7camera/frame.
+- Báo cáo P1 và516flags khớp chạy lại đủ6lô;57test đã đạt ở lượt kiểm độc lập trước, không sửa bộ chấm.
+- Audit P2 hiện14sự kiện:12pass2 lo1/lo2 +2pass3 lo5, bảo toàn lượt mở lại; tất cả fixed=N. Hai lượt lo5 là kiểm local, ghi rõ phương pháp trong log.
+- Đã có TK-1 và mô tả3Car lo1. Day24 audit có14E8/17dòng mã lỗi; script không bắt14E8 này trong phạm vi mẫu đã rà, không suy thành tỷ lệ toàn bộ dữ liệu.
+- Thiếu để hoàn tất: lo6_fixed +fix_log; nhãn cuối lo3/lo4 và qc.csv đúng hash; audit P1/P3 để kiểm tổng≤40; đáp ánT7. Chi tiết hiện hành và tin nhắn gửi nhóm: docs/P2-final-handoff.md.
