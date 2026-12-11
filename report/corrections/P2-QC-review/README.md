@@ -1,3 +1,16 @@
+# Đã áp dụng duyệt xóa E/F/G
+
+Minh duyệt “E F G xóa cả”. Đã xóa đúng lo4/s04f07:p2 pp698, lo4/s04f07:p25 pp763 và lo4/s05f09:p4 pp673 theo thứ tự trước sửa. Không suy thêm mã lỗi/mức từ lời duyệt. lo4 từ 168 còn 165 box; tất cả trường của box còn lại giữ nguyên. C/D vẫn giữ nguyên theo xác nhận xe thu dữ liệu trước đó.
+
+Tổng cộng 9 phép xóa đã duyệt qua các lần đính chính: lo3 xóa1, lo4 xóa5, lo6 xóa3. Nhãn hiện có: lo3 182, lo4 165, lo6 189. Fix log, quyết định duyệt và bảng đổi pN theo pp_id đã được cập nhật. Không mở thêm T4, không sửa CVAT.
+
+Mẫu QC rút lại theo đúng seed 3TKCHANTO trên nhãn mới: 60 dòng, 51 dòng đủ mã/mức và 9 dòng còn thiếu. Chỉ chuyển nhận xét khi cùng vật và nội dung box không đổi; không dùng pN cũ hoặc tự chấm OK cho mẫu mới. Xem pending-current-qc.csv. E/F/G đã được giải quyết bằng xóa; trạng thái chờ trong các phần lịch sử bên dưới không còn áp dụng cho ba vật này. D đã duyệt giữ nhưng hạn chế bằng chứng hình học/hướng vẫn được ghi trong note.
+
+Bản đính chính ở nhánh riêng, main và tags khóa/nộp giữ nguyên. Tám sự kiện audit P2 vẫn chưa đủ nguồn; không tự trừ ngân sách hoặc nhận đã hoàn tất toàn bộ QC. Chưa chứng nhận sáu lô Release.
+
+---
+## Lịch sử trước khi duyệt E/F/G
+
 # Rà 11 dòng QC còn thiếu — cập nhật hiện hành
 
 Đã xem lại đủ 11 dòng QC trên bộ nhãn sau xóa A/B. 7 dòng được chấm thêm: 1 OK, 1 E3 nhẹ, 2 E6 chính, 3 E8 nhẹ. Không sửa hoặc xóa thêm nhãn trong lần này; chỉ cập nhật kết quả QC và trạng thái bằng chứng. Hai box E6 là nhận xét QC, không phải phép xóa đã được duyệt.
