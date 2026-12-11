@@ -1,0 +1,33 @@
+[
+  {
+    "lot": "lo6",
+    "frame": "s01f43",
+    "box_id": "p25",
+    "pp_id": 400,
+    "ego_identity_source": "Ego-region box contains vehicle-mounted camera origin(s); consistent with confirmed C/D region",
+    "lidar_frame": "x forward, y left, z up (KITTI-like); origin = LiDAR centre",
+    "yaw_degrees": 171.77274698022083,
+    "deviation_from_forward_deg": 171.77274698022083,
+    "camera_centers_inside": [
+      "cam05"
+    ],
+    "proposed_code": "E1",
+    "label_changed": false
+  },
+  {
+    "lot": "lo6",
+    "frame": "s04f47",
+    "box_id": "p11",
+    "pp_id": 200,
+    "ego_identity_source": "Minh confirmed D",
+    "lidar_frame": "x forward, y left, z up (KITTI-like); origin = LiDAR centre",
+    "yaw_degrees": 268.0583044519556,
+    "deviation_from_forward_deg": 91.94169554804438,
+    "camera_centers_inside": [
+      "cam05",
+      "cam08"
+    ],
+    "proposed_code": "E1",
+    "label_changed": false
+  }
+]

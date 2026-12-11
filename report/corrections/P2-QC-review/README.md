@@ -1,3 +1,28 @@
+# Đã kiểm đủ 9 dòng QC còn thiếu — trạng thái hiện hành
+
+Đã chấm đủ 9 dòng trên đúng nhãn sau xóa E/F/G: 1 OK, 2 E3 nhẹ, 3 E6 chính, 2 E1 chính và 1 E8 nhẹ. Bộ qc.csv hiện có đủ 60/60 dòng mã/mức hợp lệ, đúng seed 3TKCHANTO và hash từng lô; pending-current-qc.csv không còn dòng chờ. Đây là 60 dòng đã chấm, không phải 60 box đúng hoặc sáu lô đã được Release. Các giới hạn quan sát còn ghi trong từng note.
+
+Không xóa/sửa thêm nhãn trong lần rà này. Lo3/lo4/lo6 vẫn có 182/165/189 box. Những box được chấm E6 vẫn tồn tại trong nhãn, vì kiểm QC ghi nhận lỗi, không phải tự động xóa mọi box sai. Giữ nguyên bộ nhãn thì không cần rút lại mẫu. Nếu nhóm tiếp tục sửa nhãn, phải xử lý lại mẫu/hash theo quy định.
+
+## D đã được chấm bằng căn cứ mới
+
+Minh đã xác nhận D là xe thu dữ liệu và giữ nguyên. Trước đây thiếu căn cứ chốt hướng; lần này đối chiếu trực tiếp calib.json, mục s04.meta_info.lidar_frame ghi x forward,y left,z up (KITTI-like). Đây là hệ tọa độ dữ liệu thực, khác minh họa VF trong README. Hướng ego tham chiếu là +x, không phải -y.
+
+D pp200 có yaw4.6785rad=268.05830°, lệch ngắn nhất91.94170° so với +x, vượt ngưỡng E1 >90°. Ghi E1/chinh mà không đổi class hoặc xoay box. Ca gần cảm biến lo6/s01f43:p25 pp400 chứa tâm camera gắn trên xe và khớp vùng ego; yaw2.998rad=171.77275°, ghi E1/chinh, kèm giới hạn nhận dạng trong note. ego-heading-evidence.json chứa số liệu dẫn xuất; ảnh phân tích chỉ ở local, không đẩy ảnh/điểm/calib gốc.
+
+## Còn gì ngoài QC
+
+- Chưa xác minh nguồn 8 sự kiện audit mang P2; danh sách hợp 47 bản ghi chưa phải số lượt mở thực đã chốt. Không tự trừ ngân sách.
+- Cần nguồn nghiệm thu T4 vòng 3 đúng phiên bản lo4 sau scale và lo6 -0,50m. Các lượt QC không tự thay thế nguồn nghiệm thu này.
+- Bộ này là đính chính trên nhánh riêng; main và tags khóa/nộp giữ nguyên. Nhóm cần xác định cách tiếp nhận đính chính sau khóa. Coach không công bố đáp án T7 theo Minh, không còn chờ đáp án hoặc tự tạo Gold.
+
+Đã hết dòng QC trống trong bộ hiện hành. Quyết định Hold/Rework/Release của nhóm cần dựa trên lỗi tồn dư và các mục hồ sơ còn thiếu, không suy từ việc đủ 60 dòng. Chưa đồng bộ bản sửa vào CVAT hoặc tự nhận đã thay bài nộp.
+
+Các phần dưới là lịch sử trước lần kiểm này, giữ để truy vết. Khi trạng thái khác nhau, dùng phần hiện hành ở trên.
+
+---
+## Lịch sử trước lần rà 9 dòng
+
 # Đã áp dụng duyệt xóa E/F/G
 
 Minh duyệt “E F G xóa cả”. Đã xóa đúng lo4/s04f07:p2 pp698, lo4/s04f07:p25 pp763 và lo4/s05f09:p4 pp673 theo thứ tự trước sửa. Không suy thêm mã lỗi/mức từ lời duyệt. lo4 từ 168 còn 165 box; tất cả trường của box còn lại giữ nguyên. C/D vẫn giữ nguyên theo xác nhận xe thu dữ liệu trước đó.
