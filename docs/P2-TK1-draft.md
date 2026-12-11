@@ -19,3 +19,8 @@ Audit vòng 2 Day24 có 17 dòng mã hóa, gồm 14 E8; script bắt được 0/
 ## P1 cần bổ sung trước khi đưa vào ket-qua/tickets/TK-1.md
 
 Mô tả thật 1–2 box đã mở; mã vai thực hiện P2; dòng audit; độ lệch tâm nếu kết luận E7; mức lỗi; phạm vi được xác nhận; phép sửa thực và số box; chỉ số sau sửa; các box khác dùng xác minh. Giữ bản này là nháp cho đến khi có bằng chứng.
+
+
+## Cập nhật sau tái kiểm
+
+Các chỗ chờ bằng chứng ở bản nháp trên đã được bổ sung cho3Car ở [P2-recheck-results.md](P2-recheck-results.md). Phiếu có bằng chứng hiện tại nằm tại [ket-qua/tickets/TK-1.md](../ket-qua/tickets/TK-1.md); chưa có xác minh sau sửa hoặc Release. Biểu đồ/camera chỉ lưu local.

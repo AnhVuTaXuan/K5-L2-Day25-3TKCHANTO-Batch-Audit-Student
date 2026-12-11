@@ -1,5 +1,7 @@
 # P2 — kiểm tra độc lập trên máy Minh
 
+> Đây là biên bản lượt đầu. Kết quả tái kiểm mới nhất ở [P2-recheck-results.md](P2-recheck-results.md): Pedestrian đã OK, L-XY có bằng chứng3Car; chỉ Truck còn chờ chính sách ego. Tổng lượt P2 hiện12.
+
 ## Phạm vi và người thực hiện
 
 Minh yêu cầu tiếp tục độc lập trên máy hiện tại; sau đó xác nhận Coach đã cho phép AI xem camera/3D trong CVAT. Người thao tác thực là AI hỗ trợ P2 bằng Browser Use. Không ghi Minh/P1/P3 đã trực tiếp xác nhận các ca này. Giữ các kết luận ở trạng thái chờ Minh duyệt.
@@ -48,3 +50,6 @@ ket-qua/audit_log.csv ghi đủ 7 opened=Y. Hai dòng chưa kết luận cố ý
 Lo1: dấu hiệu script L-XY tái lập, nhưng chưa đủ xác nhận trực quan 2–3 ca cùng hướng/mức lệch. Chưa chạy sửa cả lô. Lo2: script L-NONE tái lập, chưa đủ căn cứ tuyên bố mọi box mẫu đều OK; có một thông số kích thước ngoài bảng và hai ca cần làm rõ.
 
 Vòng3/QC chưa làm: cần bản sau sửa và QC mẫu cuối. Nhãn gốc/bản sao đều chưa áp biến đổi. Không ghi Release/Rework thay nhóm và chưa đặt tag khóa/nộp.
+
+
+**Chốt sau thông tin Coach qua Minh:** ego được phép gán nhãn; lo2 p26 chuyển từ PENDING sang E4 chinh (xe con/SUV nền tảng bị gán Truck), không E6/không xóa. lo2 p10 là OK theo mặt vỉa hè; lo1 L-XY được hỗ trợ bằng3Car. Audit hiện12lượt P2, không còn code trống. Xem P2-recheck-results.md cho kết luận mới nhất; các đoạn PENDING phía trên giữ lịch sử lượt trước. Chưa đổi nhãn CVAT, chưa QC hoặc Release.

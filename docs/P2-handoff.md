@@ -101,3 +101,11 @@ Theo yêu cầu Minh không ngồi cùng P1, đã tạo hai REVIEW-COPY lo1 task
 ket-qua/audit_log.csv có 7 opened=Y, fixed=N; 5 cảnh báo E3 nhẹ theo cận nguyên bảng kích thước chờ Minh duyệt, 2 dòng PENDING để trống code/level. Đây là log chưa chốt, không phải 7 box đã QC đạt. Bộ đếm hiện có 7 lượt P2; phải gộp lượt P1/P3 trước khi tính ngân sách nhóm còn lại. Lo1 chưa đủ bằng chứng trực quan xác nhận L-XY; lo2 chưa đủ căn cứ kết luận cả mẫu đúng. Không chạy fix_lot hay ký Release từ kết quả này.
 
 Kiểm độc lập P1: JSON report và 516 dòng flags khớp hoàn toàn chạy lại; 57 pytest đạt với UTF-8. T1 mới xác minh số học, thiếu3snapshot nguồn để tái lập matching. Không sửa bộ chấm Coach. Không đưa ảnh/point cloud lên Git.
+
+
+## Tái kiểm mới nhất — thay thế kết luận chưa xác nhận L-XY
+
+Đọc [P2-recheck-results.md](P2-recheck-results.md): Pedestrian lo2 p10 đã OK theo mặt vỉa hè (+0,222m<0,3m); Truck lo2 p26 còn chờ chính sách ego. Ba Car lo1 pp_id603/201/72 ở3frame xác nhận lệch footprint cùng hướng, hỗ trợ L-XY. Tổng12lượt P2 đã ghi, gồm5lượt mới; không mất7lượt trước. Có bản dịch thử chỉCar trả L-NONE ở script, chưa có kiểm sau sửa/QC nên vẫn local, fixed=N. Ticket TK-1 đã có bằng chứng cập nhật. Không áp dụng bản dịch toànlô vì phát sinh cờ L-Z Cyclist.
+
+
+**Chốt sau thông tin Coach qua Minh:** ego được phép gán nhãn; lo2 p26 chuyển từ PENDING sang E4 chinh (xe con/SUV nền tảng bị gán Truck), không E6/không xóa. lo2 p10 là OK theo mặt vỉa hè; lo1 L-XY được hỗ trợ bằng3Car. Audit hiện12lượt P2, không còn code trống. Xem P2-recheck-results.md cho kết luận mới nhất; các đoạn PENDING phía trên giữ lịch sử lượt trước. Chưa đổi nhãn CVAT, chưa QC hoặc Release.
