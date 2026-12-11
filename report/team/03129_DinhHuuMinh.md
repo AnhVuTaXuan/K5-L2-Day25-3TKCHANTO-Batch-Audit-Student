@@ -1,14 +1,14 @@
 # Phiếu cá nhân · Day 25 · P2
 
-- Nhóm: 3TKCHANTO. Thành viên: Đinh Hữu Minh. MSSV: 2A202603129. Mã vai: P2.
+- Nhóm: 3TKCHANTO. Thành viên: Đinh Hữu Minh. MSSV đầy đủ: 2A202603129; mã nộp bài theo TEAM/Coach: 03129. Mã vai: P2.
 - Phần việc: giữ task gốc lo3–lo4; đọc script lo3–lo4 ở vòng 1; mở lo1–lo2 ở vòng 2; xác minh lo5–lo6 ở vòng 3; QC lo3–lo4; đóng góp TK-1 và điểm yếu Day 24.
-- **Trạng thái: bản nháp trước xác minh trực quan, chưa đủ điều kiện nộp.** Đã thiết lập môi trường, giải mã dữ liệu và nạp đủ pre-label gốc lo3/lo4 vào task 46/47, gán ongbin123. Đã tái tính số liệu lo3/lo4 (local/minh/numeric_review.json), số box/ground của lo1/lo2/lo5/lo6 và phép dịch thử lo1 chưa áp dụng (local/minh/P2_numeric_support.json). Đã tìm được điểm yếu Day24 có nguồn và chuẩn bị bảng tra 11 ca T4, 353 box gốc lo3/lo4. Chưa có batch_report hoàn chỉnh của P1, ghi chú mở box, kết quả QC, số liệu T1 và đáp án Coach T7. Không coi kế hoạch mở box là việc đã thực hiện.
+- **Trạng thái: bản nháp T4, chưa đủ điều kiện nộp cuối.** Đã nhận bản chốt P1 (commit 05a7f6e): kế hoạch, script, batch_report, flags và kết quả T1. TEAM dùng 5 số cuối MSSV; bộ kiểm git_gate/tests giữ nguyên bản đề. Các số liệu bên dưới phân biệt rõ báo cáo P1, phép đo local và quan sát chưa thực hiện. Chưa có kết quả mở box P2, QC hoặc đáp án T7.
 
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
 | --- | --- | --- | --- |
-| T1 · Frame đo mốc đối chiếu | Chưa có kết quả cost Day25-T1; chưa kết luận mức tiết kiệm công sửa. Đã xác định điểm yếu Day24 để đóng góp T5. | Audit Day24 vòng 2 có 14 E8 trong 17 dòng mã hóa; script bắt được 0/14 ca E8 theo cột nhật ký. Đây là phạm vi audit, không phải tỷ lệ lỗi toàn dữ liệu. Chưa nhận frame đo T1 và ba kết quả cost. | Nhận prelabel_report.md từ P1 để điền T1; dùng camera kiểm che khuất/đầu đuôi thay vì chỉ tin cờ hình học. Nguồn chi tiết ở phần Điểm yếu Day24 bên dưới. |
-| Lô của tôi ở vòng 1 | lo3: nghi L-YAW, chưa xác nhận; lo4: nghi L-SIZE trên Car. | Đã tái tính local: lo3 có 183 box, gồm 38 Cyclist; 7/17 Cyclist đủ điều kiện so hướng với Car gần trong 8 m lệch >135°, tương ứng 41,2%. lo4 có 170 box, gồm 135 Car; trung vị Car 3,5398 × 1,4863 × 1,2741 m; 0/135 Car nằm trọn Bảng 4.3; 48/135 = 35,6% bị E3 theo starter vì rule_size dùng cận bảng nới ±15%. Đây là số liệu script, chưa phải quan sát CVAT của tôi. | Đối chiếu với batch_report của P1; nhận mô tả camera từ P3 cho lo3 và xác nhận co nhỏ Car của lo4. Không tự xoay Cyclist theo Car bên cạnh. |
-| Lô của tôi ở vòng 2 | Kế hoạch: kiểm L-XY của lo1 và tìm phản chứng cho L-NONE của lo2. Chưa mở box. | Đã tính thử riêng trên 219 box lo1 trong 50 m: dịch (-0,4; +0,3) m tăng trung bình tổng điểm trong cuboid 138,840 → 208,192 (+49,95%); chưa áp sửa. Chỉ số đếm tổng điểm này khác định nghĩa của bàn giao 30,678 → 45,707. lo2 có 145 box, 114 trong 50 m; cả 145 box thiếu pp_id nguồn. | Mở tối đa 4 box lo1 và 3 box lo2; ghi tình trạng thật. Với lo2, nhờ P1 đối chiếu frame + hình học/class vì không có pp_id gốc. Không suy tăng điểm thành tâm đã đúng. |
+| T1 · Frame đo mốc đối chiếu | Theo báo cáo nhóm P1, frame s03f50: sửa pre-label tiết kiệm 60,0% công so vẽ mới; chưa coi đây là thao tác trực quan do tôi thực hiện. | ket-qua/prelabel_report.md: giữ 7, sửa 1, xóa 3, thêm 3; công 4,4 so vẽ mới 11. So Day24 v1: công từ 7,0 trước sửa xuống 4,6 sau sửa. | Khi trình bày, dẫn đúng nguồn nhóm/P1 và phân biệt công sửa với độ chính xác nhãn. |
+| Lô của tôi ở vòng 1 | lo3: nghi L-YAW, chưa xác nhận; lo4: nghi L-SIZE trên Car. | Đã tái tính local: lo3 có 183 box, gồm 38 Cyclist; 7/17 Cyclist đủ điều kiện so hướng với Car gần trong 8 m lệch >135°, tương ứng 41,2%. lo4 có 170 box, gồm 135 Car; trung vị Car 3,5398 × 1,4863 × 1,2741 m; 0/135 Car nằm trọn Bảng 4.3; 48/135 = 35,6% bị E3 theo starter vì rule_size dùng cận bảng nới ±15%. Đây là số liệu script, chưa phải quan sát CVAT của tôi. | Đã đối chiếu batch_report của P1 tại 05a7f6e; nhận mô tả camera từ P3 cho lo3 và xác nhận co nhỏ Car của lo4. Không tự xoay Cyclist theo Car bên cạnh. |
+| Lô của tôi ở vòng 2 | P2 kiểm lo1 Task40 và lo2 Task41 trên máy P1; chưa có quan sát mở box của tôi. | batch_report P1 báo lo1 L-XY: dịch thử (-0,4; +0,3) m tăng tổng điểm trên mặt đất trong box từ 30 678 lên 45 707 (+49,0%); lo2 L-NONE. Đây là số đếm nguyên, khác phép đo trung bình tổng điểm local 138,840 → 208,192. | BEV kiểm lo1 tối đa 4 box, lo2 tối đa 3 box; dùng camera/side khi cần. Chỉ ghi nhận, chưa sửa tay. Lo2 thiếu pp_id gốc, nhờ P1 đối chiếu frame/hình học. |
 | Lô của tôi ở vòng 3 | Kế hoạch: kiểm bản lo6 sau sửa và kiểm chéo lo5; chưa xác minh thành công. | Đã tái tính lo6 gốc: 192 box; trung vị base−ground_z Car +0,51785 m (117 ca đo ground), Cyclist +0,55467 m (56 ca). lo5 có 182 box; hai ca dự kiến s01f40:p29 và s02f33:p11 có offset +0,447/+0,395 m, cần xem địa hình. | Dùng đúng lo6_fixed.json và ít nhất 2 box khác dùng sửa; chưa nhận bản sửa nên chưa ghi kết quả sau sửa. Với lo5, phân biệt đường dốc/vỉa hè và lệch thật trước khi ghi E2 hoặc kết luận cả lô. |
 | Một cảnh báo của script mà tôi cho là nhầm | Ứng viên cần kiểm: L-YAW của lo3; chưa đủ bằng chứng để khẳng định cảnh báo nhầm. | 7/17 = 41,2% chỉ so hướng Cyclist với Car gần nhất; hai xe có thể đi ngược chiều hợp lệ. | P3 đối chiếu bộ 7 ảnh camera cho ít nhất 2 Cyclist bị cờ. Bổ sung frame/pp_id, hướng thật và số ca xác nhận/bác bỏ. |
 | Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | Chưa có trường hợp thực tế được ghi nhận. | Chưa có mô tả trước/sau cho một box cụ thể. | Điền một box thực: lô, frame, pN và pp_id, vì sao định giữ, bằng chứng khiến đổi ý, mã E, mức độ và phép sửa. Không dùng box dự kiến thay cho ca đã xem. |
@@ -23,7 +23,7 @@ Lỗi một box là sai lệch riêng của một đối tượng (ví dụ E3: 
 
 **2. Sau sửa, bằng chứng nào để giữ hay hoàn tác?**
 
-Giữ phép sửa khi chỉ số mục tiêu cải thiện, không tạo sai lệch mới và ít nhất 2 box khác với các box dùng chẩn đoán xác nhận hình học phù hợp. Ví dụ lo1: bàn giao báo dịch thử dx=-0,4 m, dy=+0,3 m làm chỉ số điểm trong box tăng từ 30,678 lên 45,707, tức (45,707/30,678−1)×100 ≈ 49,0%. Đây là kết quả thử do nhóm bàn giao, chưa đủ để tôi xác nhận đã sửa thành công. Người vòng 3 của lo1 là P3, cần kiểm BEV trên các box khác như s04f15:p17 và s05f39:p18. Phần tôi xác minh lo6 phải bổ sung trung vị base−ground_z sau sửa so với trước +0,518 m (Car), +0,555 m (Cyclist), cùng side view của s01f56:p28 và s03f57:p30. Nếu độ lệch tăng hoặc box xuyên đất/bao vật kém hơn thì hoàn tác, ghi tham số và chỉ số vào fix_log.csv rồi tái kiểm.
+Giữ phép sửa khi chỉ số mục tiêu cải thiện, không tạo sai lệch mới và ít nhất 2 box khác với các box dùng chẩn đoán xác nhận hình học phù hợp. Ví dụ lo1: báo cáo P1 ghi dịch thử dx=-0,4 m, dy=+0,3 m làm tổng số điểm trên mặt đất trong box tăng từ 30 678 lên 45 707, tức (45 707/30 678−1)×100 ≈ 49,0%. Đây là kết quả thử do nhóm bàn giao, chưa đủ để tôi xác nhận đã sửa thành công. Người vòng 3 của lo1 là P3, cần kiểm BEV trên các box khác như s04f15:p17 và s05f39:p18. Phần tôi xác minh lo6 phải bổ sung trung vị base−ground_z sau sửa so với trước +0,518 m (Car), +0,555 m (Cyclist), cùng side view của s01f56:p28 và s03f57:p30. Nếu độ lệch tăng hoặc box xuyên đất/bao vật kém hơn thì hoàn tác, ghi tham số và chỉ số vào fix_log.csv rồi tái kiểm.
 
 **3. Nếu lô sau sửa chỉ còn 7 box đủ điều kiện QC?**
 
@@ -31,7 +31,7 @@ Chọn **Hold** vì 7 < 8 box tối thiểu mỗi lô. QC toàn bộ 7 box trong
 
 ## Dữ liệu cần bổ sung trước khi nộp
 
-T1; batch_report gốc/sau sửa; các dòng audit P2 thực tế; QC lo3 và lo4 trên đúng phiên bản cuối; 1–2 mô tả camera/3D lo1 cho TK-1; một box đã đổi ý; đáp án T7 và câu tự đối chiếu. Chỉ đổi nhãn trạng thái thành hoàn chỉnh sau khi bổ sung các bằng chứng này.
+Báo cáo sau sửa; các dòng audit P2 thực tế; QC lo3 và lo4 trên đúng phiên bản cuối; 1–2 mô tả camera/3D lo1 cho TK-1; một box đã đổi ý; đáp án T7 và câu tự đối chiếu. Chỉ đổi nhãn trạng thái thành hoàn chỉnh sau khi bổ sung các bằng chứng này.
 
 ## Điểm yếu Day24 đóng góp cho T5
 
@@ -43,3 +43,7 @@ Bài học áp dụng Day25: dùng camera để xác nhận che khuất và hư�
 ## Cập nhật bàn giao bằng Browser Use
 
 Đã kiểm metadata hai task trên giao diện browser tích hợp, lưu hướng dẫn kiểm trực tiếp trong Task description/Annotation guide của lo3 và lo4; không điều khiển desktop. Nhãn gốc và trạng thái job chưa được đánh dấu hoàn tất. Hồ sơ nhóm TEAM đã điền; số liệu và danh sách ca chia sẻ ở [P2-numeric-review](../../docs/P2-numeric-review.md), đóng góp TK-1 ở [bản nháp](../../docs/P2-TK1-draft.md). Chưa coi các thao tác chuẩn bị này là lượt mở box hoặc QC đã đạt.
+
+## Bàn giao mới của P1
+
+Đã đồng bộ đến 05a7f6e và đổi tên báo cáo theo 03129; MSSV đầy đủ vẫn giữ trong thông tin cá nhân. P1 đã khôi phục labkit/git_gate.py và tests/test_final_submission.py nguyên bản đề theo quy ước Coach dùng 5 số cuối. Vòng 2 chỉ xem/ghi bằng chứng: pass=2, reviewer=P2, opened=Y, fixed=N. Không ghi người khác đã kiểm nếu chưa có xác nhận thật.

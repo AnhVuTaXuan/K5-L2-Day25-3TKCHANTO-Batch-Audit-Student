@@ -5,7 +5,7 @@
 - Máy P2 đã có hai task gốc lo3/lo4, owner và assignee ongbin123; task/job 46/45 và 47/46. 183 và 170 cuboid, hình học/pp_id khớp nguồn; 6 frame/task và 7 camera/frame.
 - Đã đọc và tái tính số liệu lo3/lo4, đối chiếu số box và chỉ số kích thước/yaw với bàn giao.
 - Đã chuẩn bị 11 box T4 dành cho P2 và bảng tra 353 box gốc của lo3/lo4 trong bán kính 50 m. Đây là kế hoạch/danh sách quần thể, chưa phải nhật ký mở hoặc mẫu QC đã chấm.
-- Chưa có audit T4, bản sửa lo4/lo6, mẫu QC cuối hoặc đáp án T7 trong bản repo kiểm tra ngày 11/12/2026; ket-qua trên GitHub vẫn chỉ có .gitkeep tại thời điểm kiểm tra.
+- Cập nhật tại 05a7f6e: đã nhận kế hoạch, script hoàn chỉnh, batch_report, flags, prelabel_report và TEAM chốt từ P1. Chưa nhận audit T4 thực tế, bản sửa lo4/lo6, mẫu QC cuối hoặc đáp án T7.
 
 ## Kết quả đọc script cho vòng 1
 
@@ -76,9 +76,19 @@ TEAM.md đã điền nhóm 3 người; số liệu chi tiết và 11 ca P2 nằm
 | QC lo3/lo4 của P2 | qc.csv do P1 rút từ nhãn cuối, lo4_fixed.json nếu đã sửa | Máy Minh sau đồng bộ |
 | Hoàn tất phiếu T1 và đối chiếu T7 | prelabel_report nhóm, kết quả cost T1, đáp án Coach | Báo cáo cá nhân P2 |
 
-Nhóm chưa có kết quả trong ket-qua trên origin tại lần kiểm tra này. Không đưa hướng dẫn Task description thành bằng chứng đã xem box. Sau khi có quan sát, ghi log thật rồi dùng script audit_report kiểm ngân sách. Không đặt tag lock-d25/submit-d25 cho gói chuẩn bị này.
+Ghi chú lịch sử lượt chuẩn bị trước 05a7f6e: khi đó chưa có kết quả nhóm trong ket-qua; hiện đã nhận đủ T1–T3 từ P1. Không đưa hướng dẫn Task description thành bằng chứng đã xem box. Sau khi có quan sát, ghi log thật rồi dùng script audit_report kiểm ngân sách. Không đặt tag lock-d25/submit-d25 cho gói chuẩn bị này.
 
 
-### Sửa lỗi kiểm MSSV trong labkit
+### Quy ước MSSV sau bàn giao P1 — thay thế cách xử lý trước
 
-Bộ kiểm gốc chỉ cho MSSV toàn chữ số, nên từ chối mã thật 2A202603129 và tên báo cáo tương ứng. Đã sửa ba kiểm tra trong labkit/git_gate.py để nhận mã bắt đầu bằng chữ số, theo sau là chữ/số, vẫn giữ kiểm trùng và kiểm báo cáo từng người. Tám test test_final_submission.py đạt, gồm test mới với MSSV chữ-số và kiểm không chấp nhận đường dẫn vượt thư mục. Không đổi MSSV thật để lách kiểm tra. Đây là sửa công cụ kiểm bài, không phải kết quả audit/QC.
+Theo Coach qua P1, dùng 5 số cuối MSSV trong TEAM/tên báo cáo: P1 03173, P2 03129, P3 03058. Báo cáo Minh hiện là report/team/03129_DinhHuuMinh.md. P1 đã khôi phục labkit/git_gate.py và tests/test_final_submission.py nguyên bản đề tại 05a7f6e. Bản nới regex trước đó không còn áp dụng; không cần sửa bộ chấm.
+
+### T4 vòng 2 theo bàn giao mới
+
+P2 sang máy Vũ: lo1 Task40 (BEV, nghi L-XY) và lo2 Task41 (L-NONE, tìm phản chứng). Đây là ID trên CVAT máy Vũ, không phải task40/41 của localhost máy Minh. P3 sang máy Minh kiểm lo3 Task46/lo4 Task47; P1 sang máy Văn kiểm lo5/lo6. Không tạo task gốc trùng.
+
+Chỉ mở/xem/ghi bằng chứng, không sửa tay hàng loạt. Log P2: pass=2, reviewer=P2, opened=Y, fixed=N; OK để trống level, E1–E8 cần nang/chinh/nhe. scope ghi phạm vi bằng chứng thực tế, thống nhất P1 trước khi gộp. Chưa có mô tả thật thì không tạo dòng OK/E thay người kiểm.
+
+Lo1 từ batch_report: above_ground_pts_base=30678, best_shift_pts=45707, gain=0.49. Đây là tổng điểm nguyên, không phải số thập phân 30.678/45.707. Phép đo local trung bình tổng điểm là chỉ số khác.
+
+Đủ kết luận cả lô theo kế hoạch khi chỉ số đủ mẫu vượt ngưỡng, lệch rõ so lô khác, và 2–3 box thực tế xác nhận cùng hướng/độ lớn. Khi 3/3 box xác nhận rõ, dừng mở thêm và gửi P1; không mặc định phải dùng hết 4 lượt. Còn lẫn lộn/không rõ thì ghi chưa đủ bằng chứng, không ép kết luận L-NONE/L-XY.
