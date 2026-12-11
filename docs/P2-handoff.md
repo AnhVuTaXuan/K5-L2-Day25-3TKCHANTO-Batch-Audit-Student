@@ -92,3 +92,12 @@ Chỉ mở/xem/ghi bằng chứng, không sửa tay hàng loạt. Log P2: pass=2
 Lo1 từ batch_report: above_ground_pts_base=30678, best_shift_pts=45707, gain=0.49. Đây là tổng điểm nguyên, không phải số thập phân 30.678/45.707. Phép đo local trung bình tổng điểm là chỉ số khác.
 
 Đủ kết luận cả lô theo kế hoạch khi chỉ số đủ mẫu vượt ngưỡng, lệch rõ so lô khác, và 2–3 box thực tế xác nhận cùng hướng/độ lớn. Khi 3/3 box xác nhận rõ, dừng mở thêm và gửi P1; không mặc định phải dùng hết 4 lượt. Còn lẫn lộn/không rõ thì ghi chưa đủ bằng chứng, không ép kết luận L-NONE/L-XY.
+
+
+## Cập nhật mới nhất: P2 kiểm độc lập trên máy Minh
+
+Theo yêu cầu Minh không ngồi cùng P1, đã tạo hai REVIEW-COPY lo1 task48/job47 và lo2 task49/job48 từ JSON/cvat.zip gốc; không dùng task ID40/41 ở máy Minh. Sau Minh xác nhận Coach cho phép AI xem camera/3D, AI hỗ trợ P2 đã mở đúng 4+3 box; xem 3D và cam01/03/05, không khẳng định xem hết7camera. Chi tiết mới nhất ở [P2-independent-check.md](P2-independent-check.md), thay thế trạng thái chưa mở ở các mục chuẩn bị phía trên.
+
+ket-qua/audit_log.csv có 7 opened=Y, fixed=N; 5 cảnh báo E3 nhẹ theo cận nguyên bảng kích thước chờ Minh duyệt, 2 dòng PENDING để trống code/level. Đây là log chưa chốt, không phải 7 box đã QC đạt. Bộ đếm hiện có 7 lượt P2; phải gộp lượt P1/P3 trước khi tính ngân sách nhóm còn lại. Lo1 chưa đủ bằng chứng trực quan xác nhận L-XY; lo2 chưa đủ căn cứ kết luận cả mẫu đúng. Không chạy fix_lot hay ký Release từ kết quả này.
+
+Kiểm độc lập P1: JSON report và 516 dòng flags khớp hoàn toàn chạy lại; 57 pytest đạt với UTF-8. T1 mới xác minh số học, thiếu3snapshot nguồn để tái lập matching. Không sửa bộ chấm Coach. Không đưa ảnh/point cloud lên Git.
