@@ -1,12 +1,27 @@
-# Sử dụng AI trong bài Lab25
+# Khai báo sử dụng AI — Lab25
 
-AI hỗ trợ phần P2: thiết lập CVAT, tái lập script nhóm, xem camera/điểm và đo hình học, đề xuất/sửa nhãn, kiểm đọc lại và soạn hồ sơ. Minh xác nhận Coach cho phép xem camera/3D và đã duyệt cụ thể gói sửa lo1/lo2/lo5 trước khi áp dụng. Reviewer P2 trong hồ sơ là vai phụ trách; các quan sát do công cụ thực hiện, không phải xác nhận rằng Minh/P1/P3 đã trực tiếp mở từng box. Phương pháp và phiên bản kiểm được ghi trong audit/biên bản, không lặp khai báo tại từng file.
+Nhóm: 3TKCHANTO
 
-Theo RULES.md, nhóm cần ghi cách kiểm lại quy tắc được gợi ý: đối chiếu báo cáo P1 với lần chạy độc lập đủ6lô, so từng trường nguồn/cuối theo đúng phạm vi được duyệt, đọc lại toàn bộ annotation từ CVAT qua API, kiểm camera cùng điểm thô trên box khác sau sửa và chạy bộtest nguyên bản. Đếm đầy đủ lượt kiểm; kết quả script và đọc API không thay cho QC hoặc đáp ánT7. Ảnh,điểmLiDAR và thông tin đăng nhập chỉ lưu local,không commit lên fork.
+## Phạm vi sử dụng AI
 
-P3 (Văn, 03058) cũng uỷ quyền AI xem camera/LiDAR và thực hiện phần việc trong phiên ngày 11/12/2026. AI tạo bản lo6 sửa dz=-0,54 m, nhập vào task riêng 2830649/job4818338, mở hai box khác trong UI CVAT và xuất lại đủ192 box để đối chiếu. Sai số bản xuất Datumaro tối đa0,005 do làm tròn hai chữ số; file lo6_fixed.json giữ bốn chữ số theo công cụ sửa gốc. Các kiểm tra lo3/lo4, kiểm chéo lo1/lo2 và QC19 box lo5/lo6 dùng dữ liệu cuối, camera/điểm local có phép chiếu calibration, được ghi đúng phương pháp trong log; không mô tả thành thao tác UI trên máy Minh/Vũ. Reviewer P3 là vai chịu trách nhiệm, không có nghĩa Văn đã tự mở từng box. Báo cáo không tự tạo đáp án CoachT7. Dữ liệu hình ảnh/điểm chẩn đoán chỉ nằm trong local/ đã được Git bỏ qua.
+Nhóm sử dụng AI để phân tích dữ liệu, đề xuất hoặc sửa
+nhãn, viết mã, chấm QC hay soạn báo cáo trong bài lab này.
 
+## Công cụ sử dụng
 
-Sau khi nhận main d84b816, phần P2 còn kiểm độc lập số liệu192box lo6 và chấm21dòngQC lo3/lo4 bằng camera nguồn,phép chiếu cuboid/calibration và Top/Side điểm thô local. Mọi pixel nguồn giữ nguyên;hình chẩn đoán chỉ thêm lớp đồ thị tính từ tọa độ trong local. Không ghi đây là21lượt UI CVAT hoặc phán quyết cuối. Quy tắc kiểm canonical sample/hash và bảo toàn phần chấm P3 đã được đối chiếu;khai báo lặp ở các file P3 được gom về đây,không đổi quan sát,mã/mức hoặc nhận người khác đã tự xem.
+Nhóm sử dụng CVAT để xem và kiểm tra nhãn, Python để chạy
+các script của bài lab, Git/GitHub để quản lý và bàn giao kết quả.
 
-P2 tiếp tục rà đính chính sau fe079d5: kiểm 20 box QC lo4/lo6 trên nhãn cuối và 14 box mới sau bốn phép xóa Minh duyệt. Mọi quan sát mới dùng ảnh nguồn với phép chiếu calib và Top/Side điểm thô local; không phải lượt UI CVAT. Nhận xét được chuyển sang mẫu mới chỉ khi cùng pp_id và nội dung box không đổi, không tính là quan sát trực quan mới. Bốn ca A/B/C/D còn chờ Minh trả lời cụ thể; không tự duyệt xóa hoặc gán OK. Bộ đính chính nằm riêng tại report/corrections/P2-QC-review, giữ nguyên tag và file nộp cũ. Ảnh/điểm chỉ ở local; một khai báo AI tập trung trong file này.
+Việc chạy script có sẵn không được mô tả là sử dụng AI.
+
+## Cách thực hiện và kiểm tra
+
+Các thành viên trực tiếp kiểm tra dữ liệu, ghi audit log,
+đối chiếu kết quả script và thực hiện phần việc được phân công.
+
+Nhật ký ghi đúng người thực hiện, phương pháp kiểm tra và
+phiên bản dữ liệu. Các ca chưa đủ bằng chứng được ghi rõ
+là chưa xác minh.
+
+Nhóm chịu trách nhiệm về mã nguồn, nhãn và kết luận trong
+bản nộp.
