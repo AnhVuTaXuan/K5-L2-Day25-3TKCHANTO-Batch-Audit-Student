@@ -17,8 +17,8 @@
   "survivors_unchanged": true,
   "C_D_geometry_unchanged": true,
   "qc_sample_size": 60,
-  "qc_graded": 49,
-  "qc_ungraded": 11,
+  "qc_graded": 56,
+  "qc_ungraded": 4,
   "qc_seed": "3TKCHANTO",
   "new_T4_openings": 0,
   "flags": 394,
@@ -36,9 +36,21 @@
     "lo3_fixed.json": "90b29eff15067477434ac75da8270c425b6213709c18b494b16c89737499ec87",
     "lo4_fixed.json": "fc4d15e029ab02e997248c5de5067b9db44530ca06e32ca9f5f77eb34a1ccce3",
     "lo6_fixed.json": "5f6c73542be131fa74f7b19ed9fca4275fe8599064f7f3a8a40cd3ca34dfec7e",
+    "new-11-review.csv": "c8133749cdc4a64f656e2687c0d50b366eb54cb4a4c33a7db13a35c27c132f50",
     "new-14-review.csv": "d435f00ac24f92bccdcbd0797fb94ac1e2f69df8575f27fc1c04a68f367f7c76",
-    "pending-current-qc.csv": "6afafe84b3c2cd1543511bba004edb1c78cab1676ac77962c2d0abc3cec98742",
+    "pending-current-qc.csv": "a35e9d7ffb1b0af02d70909268440c5ccbaf4a1c2e79622dd10ad6fa044feab8",
     "prior-qc-provenance.csv": "d8279e4ff2dd9a2d8101b5da2377852cc97f6cbad786d206497a2c4a892645cd",
-    "qc.csv": "a00800bdca19bdc33e82f58db22c29e6b5bf76fb2b61257cbb8f83ecd0517acf"
+    "qc.csv": "157a82c9129b5077273dcbba9280cf3fafcab726287da69423855c7958ad6f95",
+    "README.md": "cb86a420bb52175fb0563614455f127d426f2549f5d0ff44199a0ba7906e4de5"
+  },
+  "review11_examined": 11,
+  "review11_new_grades": 7,
+  "review11_pending": 4,
+  "no_label_changes_in_review11": true,
+  "review11_code_counts": {
+    "E3": 1,
+    "E6": 2,
+    "OK": 1,
+    "E8": 3
   }
 }

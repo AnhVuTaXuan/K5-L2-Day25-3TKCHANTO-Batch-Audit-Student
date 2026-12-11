@@ -1,3 +1,25 @@
+# Rà 11 dòng QC còn thiếu — cập nhật hiện hành
+
+Đã xem lại đủ 11 dòng QC trên bộ nhãn sau xóa A/B. 7 dòng được chấm thêm: 1 OK, 1 E3 nhẹ, 2 E6 chính, 3 E8 nhẹ. Không sửa hoặc xóa thêm nhãn trong lần này; chỉ cập nhật kết quả QC và trạng thái bằng chứng. Hai box E6 là nhận xét QC, không phải phép xóa đã được duyệt.
+
+qc.csv hiện giữ đúng 60 ID/seed/hash, có 56 dòng đủ mã/mức, 4 dòng chưa hoàn tất. new-11-review.csv chứa nguồn nhận xét và giới hạn từng ca; pending-current-qc.csv là danh sách hiện hành:
+
+| Ca | ID hiện hành | Còn thiếu |
+| --- | --- | --- |
+| E | lo4/s04f07:p2, pp698 | Ghép đúng vật trước khi phân xử lệch tâm E7 hay box không có vật E6. |
+| F | lo4/s04f07:p25, pp763 | Cyclist bị hàng rào che; chưa xác định vật tương ứng. |
+| G | lo4/s05f09:p4, pp673 | Vùng chiếu xe xa chồng xe gần; chưa đủ bằng chứng xác định vật. |
+| D | lo6/s04f47:p11, pp200 | Minh đã xác nhận xe thu dữ liệu và giữ nguyên; chỉ còn thiếu kiểm hình học/hướng, không chờ duyệt lại việc giữ. |
+
+Đã mở ảnh local cho Minh xem E/F/G, chưa có quyết định cụ thể ở thời điểm ghi bản này. Đối với Car lo4/s02f27:p26 pp803, E3 dựa vào chiều dài 3,5452 m ngoài Bảng4.3 dưới nhãn Car hiện có; note giữ giới hạn nhận dạng vật, không nhận toàn bộ box đã nghiệm thu. pp803 không phải pp973 đã xóa ở cùng pN trước đổi thứ tự.
+
+Tổng nhãn giữ nguyên: lo3 182, lo4 168, lo6 189. C/D giữ theo quyết định trước. Lần này thêm 0 lượt T4. Main và các tags nộp/khóa không thay; bản này là bổ sung trên nhánh correction/p2-qc-review, chưa đồng bộ CVAT và chưa chứng nhận sáu lô Release. Tám sự kiện P2 trong audit vẫn chưa xác minh nguồn; không tự chốt ngân sách. Coach không công bố đáp án T7 theo xác nhận Minh.
+
+Số 56/60 là số dòng đủ mã/mức, không phải 56 box đúng; mỗi note nêu tiêu chí đã kiểm và giới hạn còn lại. Các trạng thái QC cũ ở lịch sử bên dưới không thay trạng thái hiện hành này.
+
+---
+## Lịch sử trước lần rà 11 dòng
+
 # Cập nhật quyết định A/B/C/D — bản đính chính bổ sung
 
 Minh duyệt xóa A (lo4/s02f27:p26 pp973) và B (lo4/s04f07:p7 pp79). Đã xóa đúng hai box này bằng công cụ sửa của đề, mọi trường của box còn lại giữ nguyên. lo4 từ 170 còn 168 box.
