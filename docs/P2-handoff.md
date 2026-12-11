@@ -60,3 +60,25 @@ Một số box có base−ground_z vượt 0,3 m theo ước lượng vòng grou
 Đây là bàn giao phần chuẩn bị P2, chưa phải kết quả mở box hoặc nghiệm thu cuối.
 
 Công cụ kiểm hình thức QC P2 dùng trên qc.csv do nhóm rút: `python scripts/check_qc_p2.py ket-qua/qc.csv`. Công cụ chỉ đọc; kiểm reviewer P2, code/level, định dạng hash và dòng trùng. Cần chạy thêm công cụ summary gốc với data/fixed để xác minh đúng phiên bản.
+
+
+## Bàn giao gộp sau kiểm tra bằng Browser Use
+
+Đã dùng browser tích hợp của chat, không điều khiển chuột/bàn phím Windows. Giao diện task xác nhận lo3 task46/job45 và lo4 task47/job46 đều gán ongbin123, 6 frame/job, stage annotation/state new. Đã lưu hướng dẫn kiểm yaw/kích thước trong mục Task description (Annotation guide) của từng task. Không mở job để soi box, chưa tạo dòng opened=Y, chưa sửa cuboid hoặc chấm QC.
+
+TEAM.md đã điền nhóm 3 người; số liệu chi tiết và 11 ca P2 nằm trong [P2-numeric-review.md](P2-numeric-review.md); phần TK-1 ở [P2-TK1-draft.md](P2-TK1-draft.md). Các bảng tra gốc và đo local vẫn giữ trên máy Minh. Script kiểm QC đã chia sẻ ở scripts/check_qc_p2.py.
+
+| Việc còn lại | Người/đầu vào cần | Thực hiện ở đâu |
+| --- | --- | --- |
+| P2 kiểm lo1/lo2 vòng 2, đóng góp camera/BEV TK-1 | Task gốc P1 và ngân sách thực tế còn lại | Máy Vũ; tối đa 4+3 box |
+| P3 kiểm lo3/lo4 vòng 2 | Hai task trên máy Minh đã sẵn sàng | Máy Minh |
+| P2 xác minh lo5/lo6 vòng 3 | Task lo5 và bản lo6 sau sửa; ít nhất 2 box khác dùng sửa | Máy Văn |
+| QC lo3/lo4 của P2 | qc.csv do P1 rút từ nhãn cuối, lo4_fixed.json nếu đã sửa | Máy Minh sau đồng bộ |
+| Hoàn tất phiếu T1 và đối chiếu T7 | prelabel_report nhóm, kết quả cost T1, đáp án Coach | Báo cáo cá nhân P2 |
+
+Nhóm chưa có kết quả trong ket-qua trên origin tại lần kiểm tra này. Không đưa hướng dẫn Task description thành bằng chứng đã xem box. Sau khi có quan sát, ghi log thật rồi dùng script audit_report kiểm ngân sách. Không đặt tag lock-d25/submit-d25 cho gói chuẩn bị này.
+
+
+### Sửa lỗi kiểm MSSV trong labkit
+
+Bộ kiểm gốc chỉ cho MSSV toàn chữ số, nên từ chối mã thật 2A202603129 và tên báo cáo tương ứng. Đã sửa ba kiểm tra trong labkit/git_gate.py để nhận mã bắt đầu bằng chữ số, theo sau là chữ/số, vẫn giữ kiểm trùng và kiểm báo cáo từng người. Tám test test_final_submission.py đạt, gồm test mới với MSSV chữ-số và kiểm không chấp nhận đường dẫn vượt thư mục. Không đổi MSSV thật để lách kiểm tra. Đây là sửa công cụ kiểm bài, không phải kết quả audit/QC.
