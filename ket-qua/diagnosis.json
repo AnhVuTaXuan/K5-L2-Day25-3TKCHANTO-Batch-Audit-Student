@@ -1,0 +1,87 @@
+{
+  "group": "3TKCHANTO",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "Car",
+      "fix": {
+        "dx": -0.4,
+        "dy": 0.3,
+        "s05f39_p32_dz": -0.7725
+      },
+      "evidence": "batch_rule_xy tang +49.0% diem (30678->45707); audit_log.csv P2 (18 luot) xac nhan E7 lech mat bang tren CVAT/camera; sau sua lo1_fixed.json con L-NONE.",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 18,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {
+        "s05f28_p26_label": "Car"
+      },
+      "evidence": "Khong vuot nguong ca lo (L-NONE); soi 5 luot P2 thay s03f33:p10 OK tren via he, s05f28:p26 ego Truck->Car (E4); lo2_fixed.json L-NONE.",
+      "verdict": "Release",
+      "root_cause": "nhãn",
+      "opened": 5,
+      "final_file": "lo2_fixed.json"
+    },
+    "lo3": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "batch_rule_yaw bao dau hieu 7/17 (41.2%) Cyclist >135 do; qc.csv kiem 11 box co 0 loi E1 (s03f45:p2 Cyclist OK), ti_le_loi_chinh=0.182 (E6 2/11), goi_y=Release.",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 0,
+      "final_file": ""
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.14,
+        "scale_w": 1.17,
+        "scale_h": 1.17,
+        "keep_base": true
+      },
+      "evidence": "135 Car goc trung vi 3.54x1.49x1.27m (0.0% Bang 4.3, E3=35.6%); sau sua lo4_fixed.json trung vi 4.04x1.74x1.49m (54% Bang 4.3), batch_report_sau_sua L-NONE.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 0,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {
+        "drop": "s01f40:p29",
+        "occluded": "s02f33:p11"
+      },
+      "evidence": "Khong co loi ca lo (L-NONE); P2 soi 2 luot lo5 xoa box ma cay s01f40:p29 (E6) va bat occluded cho s02f33:p11 (E8); lo5_fixed.json L-NONE.",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 2,
+      "final_file": "lo5_fixed.json"
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "all",
+      "fix": {
+        "dz": -0.5
+      },
+      "evidence": "base-ground_z +0.518m (Car, n=117) va +0.555m (Cyclist, n=56); P1 soi CVAT xac nhan pp_id=996,185 bay cao (E2 nang), pp_id=918 dung huong; sau sua dz=-0.50 med_base_car=-1.73m (het L-Z).",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 3,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}
