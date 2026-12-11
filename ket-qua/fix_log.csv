@@ -5,3 +5,4 @@ lo2,s05f28:p26,Truck,label,Car,F2 approved ego label; geometry unchanged; final 
 lo5,s01f40:p29 (source),Pedestrian,drop,s01f40:p29,F3a approved tree false positive pp_id634; remove SID8232; pN renumbering documented,1,182,181,Y
 lo5,s02f33:p11,Car,occluded,true,F3b approved partial fence occlusion pp_id186; verify SID8252 flag; secondary E3 width remains,1,false,true,Y
 lo1,s05f39:p32,Car,dz,-0.7725,F4 user-approved lowering pp_id931 SID8016; only targetz; estimated road gap cleared; API220shapes verified; class not independently verified; not QC,1,base-road=+0.772513m,base-road=+0.000013m (rounded near0),Y
+lo6,lot,all,dz,-0.54,P3 authorized; original median base-ground Car+0.51785m/Cyclist+0.55467m; preserve x/y/LWH/yaw/class/IDs; task2830649 full192box export checked,192,Car+0.51785;Cyclist+0.55467,Car-0.02215;Cyclist+0.01467,s01f56:p6(pp_id918);s05f41:p7(pp_id500)
