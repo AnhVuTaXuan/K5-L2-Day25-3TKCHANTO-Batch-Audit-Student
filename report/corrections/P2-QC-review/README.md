@@ -1,3 +1,20 @@
+# Cập nhật quyết định A/B/C/D — bản đính chính bổ sung
+
+Minh duyệt xóa A (lo4/s02f27:p26 pp973) và B (lo4/s04f07:p7 pp79). Đã xóa đúng hai box này bằng công cụ sửa của đề, mọi trường của box còn lại giữ nguyên. lo4 từ 170 còn 168 box.
+
+Minh xác nhận C (lo5/s01f18:p16 pp559) và D (lo6/s04f47:p11 pp200) là xe thu dữ liệu, giữ nguyên nhãn và hình học. Không tự coi quyết định giữ là OK mọi tiêu chí: C vẫn có chiều rộng 1,6762 m dưới ngưỡng Car 1,7 m; D chưa xác minh độc lập hướng/độ khớp do camera không thấy tâm box. Không sửa kích thước hoặc hướng ngoài phạm vi duyệt.
+
+Bộ hiện hành dùng lo3_fixed.json, lo4_fixed.json và lo6_fixed.json trong thư mục này; lo1/lo2/lo5 dùng bản trong ket-qua/ ở fe079d5. Tổng cộng đã xóa 6 box theo hai lần Minh duyệt. Xem approved-decisions.csv, fix_log.csv và box-id-map.csv; mọi pN nguồn được giữ để truy vết theo pp_id.
+
+Mẫu QC đã rút lại đúng seed trên nhãn mới: 60 dòng, 49 dòng có mã/mức hợp lệ, 11 dòng chưa chấm/thiếu tiêu chí; xem pending-current-qc.csv. Nhận xét chỉ chuyển khi cùng pp_id và nội dung box không đổi. Không tự điền OK vào mẫu mới. new-14-review.csv là lịch sử lần kiểm 14 box trước đợt xóa A/B, trạng thái A/B/C/D đã được bổ sung. Cần phân biệt ID mẫu hiện hành với ID trước khi xóa.
+
+Log audit hợp giữ 47 bản ghi lịch sử, chưa phải số lượt mở thực được xác nhận; 8 sự kiện P2 vẫn chưa đủ nguồn. Lần cập nhật này thêm 0 lượt T4. Coach không công bố đáp án T7 theo xác nhận Minh. Chưa chứng nhận sáu lô Release. Main và các tag khóa/nộp giữ nguyên; bản đính chính trên nhánh riêng, chưa đồng bộ CVAT hoặc được Coach chấp nhận thay bản nộp.
+
+Chi tiết phương pháp và trạng thái trước cập nhật ở phần lịch sử bên dưới. Khi khác với phần hiện hành ở trên, dùng phần hiện hành.
+
+---
+## Lịch sử trước khi duyệt A/B/C/D
+
 # Đính chính P2 sau khi rà hồ sơ Lab25
 
 Mốc gốc: main/submit-d25 `fe079d5`; lock-d25 `013af48`. Đây là bản đính chính bổ sung để nhóm đối chiếu, chưa thay bản nộp ở tag và chưa được Coach xác nhận tiếp nhận. Không đổi hoặc tạo lại tag.

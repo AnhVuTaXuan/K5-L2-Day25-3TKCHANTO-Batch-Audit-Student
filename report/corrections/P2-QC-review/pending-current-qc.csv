@@ -1,0 +1,12 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note,pp_id
+lo4,s02f27,p26,Car,1144b7e0ab01877d33e8d3dc7988edb4bf62dfef8f6870bf76837b173a2198b2,,,,"NEW_SEEDED_QC_AFTER_AB_DROP; pp_id803; ungraded, not auto-OK",803
+lo4,s03f52,p35,Pedestrian,1144b7e0ab01877d33e8d3dc7988edb4bf62dfef8f6870bf76837b173a2198b2,,,,"NEW_SEEDED_QC_AFTER_AB_DROP; pp_id895; ungraded, not auto-OK",895
+lo4,s04f07,p2,Car,1144b7e0ab01877d33e8d3dc7988edb4bf62dfef8f6870bf76837b173a2198b2,,,,"NEW_SEEDED_QC_AFTER_AB_DROP; pp_id698; ungraded, not auto-OK",698
+lo4,s04f07,p8,Car,1144b7e0ab01877d33e8d3dc7988edb4bf62dfef8f6870bf76837b173a2198b2,,,,"NEW_SEEDED_QC_AFTER_AB_DROP; pp_id579; ungraded, not auto-OK",579
+lo4,s04f07,p13,Cyclist,1144b7e0ab01877d33e8d3dc7988edb4bf62dfef8f6870bf76837b173a2198b2,,,,"NEW_SEEDED_QC_AFTER_AB_DROP; pp_id37; ungraded, not auto-OK",37
+lo4,s04f07,p25,Cyclist,1144b7e0ab01877d33e8d3dc7988edb4bf62dfef8f6870bf76837b173a2198b2,,,,"NEW_SEEDED_QC_AFTER_AB_DROP; pp_id763; ungraded, not auto-OK",763
+lo4,s05f09,p4,Car,1144b7e0ab01877d33e8d3dc7988edb4bf62dfef8f6870bf76837b173a2198b2,,,,"NEW_SEEDED_QC_AFTER_AB_DROP; pp_id673; ungraded, not auto-OK",673
+lo5,s01f18,p18,Car,66c8282d87b0470989bafa6e7db578ba6c0fea0c3451578659dbe263c41fa576,,,,"NEW_SEEDED_QC_AFTER_AB_DROP; pp_id602; ungraded, not auto-OK",602
+lo6,s01f43,p22,Cyclist,dc24b56fd6f27f1edbbbb565e8b31fafea2ef707c2370a29b9a3057d2567e5df,,,,"NEW_SEEDED_QC_AFTER_AB_DROP; pp_id12; ungraded, not auto-OK",12
+lo6,s01f43,p34,Cyclist,dc24b56fd6f27f1edbbbb565e8b31fafea2ef707c2370a29b9a3057d2567e5df,,,,"NEW_SEEDED_QC_AFTER_AB_DROP; pp_id738; ungraded, not auto-OK",738
+lo6,s04f47,p11,Car,dc24b56fd6f27f1edbbbb565e8b31fafea2ef707c2370a29b9a3057d2567e5df,P2,,,"Carried same pp_id/content after A/B removal; not a new visual review. CORRECTION_REVIEW; D: pp200. r1.1319m, no camera with visible center; probable ego region. Dimensions valid, ground gap-0.21679m; class/heading cannot be endorsed from ring and center range alone.",200

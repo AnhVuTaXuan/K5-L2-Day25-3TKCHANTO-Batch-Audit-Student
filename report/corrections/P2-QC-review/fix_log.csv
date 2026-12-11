@@ -11,3 +11,5 @@ lo3,s05f24:p18 (pre-drop),Car,drop,432,Minh approved deletion of invalid label i
 lo6,s01f43:p30 (pre-drop),Car,drop,296,Minh approved deletion of invalid label in T6; exact pp_id checked; survivors unchanged; not an independent post-fix visual review,1,present,removed,N
 lo6,s01f43:p35 (pre-drop),Cyclist,drop,34,Minh approved deletion of invalid label in T6; exact pp_id checked; survivors unchanged; not an independent post-fix visual review,1,present,removed,N
 lo6,s01f56:p33 (pre-drop),Car,drop,433,Minh approved deletion of invalid label in T6; exact pp_id checked; survivors unchanged; not an independent post-fix visual review,1,present,removed,N
+lo4,s02f27:p26 (pre-drop),Car,drop,973,Minh approved A/B deletion; exact pp_id checked; all surviving objects identical; no independent visual recheck,1,present,removed,N
+lo4,s04f07:p7 (pre-drop),Car,drop,79,Minh approved A/B deletion; exact pp_id checked; all surviving objects identical; no independent visual recheck,1,present,removed,N
