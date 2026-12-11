@@ -1,6 +1,6 @@
 # P2 — kiểm tra độc lập trên máy Minh
 
-> Gói sửa đã được Minh duyệt và áp dụng. Kết quả hiện hành: [P2-applied-fixes.md](P2-applied-fixes.md), bàn giao [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện16sự kiện. Các trạng thái đề xuất/chờ duyệt bên dưới là lịch sử trước lần áp dụng.
+> Gói sửa đã được Minh duyệt và áp dụng. Kết quả hiện hành: [P2-applied-fixes.md](P2-applied-fixes.md), bàn giao [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện17sự kiện. Các trạng thái đề xuất/chờ duyệt bên dưới là lịch sử trước lần áp dụng.
 > Đây là biên bản lượt đầu. Kết quả tái kiểm mới nhất ở [P2-recheck-results.md](P2-recheck-results.md): Pedestrian đã OK, L-XY có bằng chứng3Car; chỉ Truck còn chờ chính sách ego. Tổng lượt P2 hiện12.
 
 ## Phạm vi và người thực hiện

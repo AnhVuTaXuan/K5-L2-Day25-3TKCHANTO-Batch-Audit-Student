@@ -1,6 +1,6 @@
 # P2 — phần chuẩn bị và bằng chứng cho nhóm Day 25
 
-> Gói sửa đã được Minh duyệt và áp dụng. Kết quả hiện hành: [P2-applied-fixes.md](P2-applied-fixes.md), bàn giao [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện16sự kiện. Các trạng thái đề xuất/chờ duyệt bên dưới là lịch sử trước lần áp dụng.
+> Gói sửa đã được Minh duyệt và áp dụng. Kết quả hiện hành: [P2-applied-fixes.md](P2-applied-fixes.md), bàn giao [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện17sự kiện. Các trạng thái đề xuất/chờ duyệt bên dưới là lịch sử trước lần áp dụng.
 ## Việc đã làm
 
 - Máy P2 đã có hai task gốc lo3/lo4, owner và assignee ongbin123; task/job 46/45 và 47/46. 183 và 170 cuboid, hình học/pp_id khớp nguồn; 6 frame/task và 7 camera/frame.

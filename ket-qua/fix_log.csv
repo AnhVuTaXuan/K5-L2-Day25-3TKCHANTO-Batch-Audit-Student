@@ -4,3 +4,4 @@ lo1,class,Car,dy,0.3,"F1 same142Car as dx row, do not sum affected count; combin
 lo2,s05f28:p26,Truck,label,Car,F2 approved ego label; geometry unchanged; final JSON and API class/attributes readback verified,1,Truck,Car,Y
 lo5,s01f40:p29 (source),Pedestrian,drop,s01f40:p29,F3a approved tree false positive pp_id634; remove SID8232; pN renumbering documented,1,182,181,Y
 lo5,s02f33:p11,Car,occluded,true,F3b approved partial fence occlusion pp_id186; verify SID8252 flag; secondary E3 width remains,1,false,true,Y
+lo1,s05f39:p32,Car,dz,-0.7725,F4 user-approved lowering pp_id931 SID8016; only targetz; estimated road gap cleared; API220shapes verified; class not independently verified; not QC,1,base-road=+0.772513m,base-road=+0.000013m (rounded near0),Y

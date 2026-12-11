@@ -1,6 +1,6 @@
 # P2 kiểm chéo lo5
 
-> Gói sửa đã được Minh duyệt và áp dụng. Kết quả hiện hành: [P2-applied-fixes.md](P2-applied-fixes.md), bàn giao [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện16sự kiện. Các trạng thái đề xuất/chờ duyệt bên dưới là lịch sử trước lần áp dụng.
+> Gói sửa đã được Minh duyệt và áp dụng. Kết quả hiện hành: [P2-applied-fixes.md](P2-applied-fixes.md), bàn giao [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện17sự kiện. Các trạng thái đề xuất/chờ duyệt bên dưới là lịch sử trước lần áp dụng.
 Ngày 11/12/2026. P2 xem hai box nguồn bằng ảnh camera local và biểu đồ điểm thô; Browser Use báo mất kết nối nên chưa mở hai box này trên giao diện CVAT. Task50/job49 là bản sao 182 box khớp nguồn, không phải task của Văn. Ghi đúng nguồn thao tác vào audit; bảo thủ tính cả hai lần kiểm local là hai lượt trong 40, không cộng thêm một lần cho mỗi góc camera của cùng ca.
 
 | Ca nguồn | Bằng chứng | Kết luận và đề xuất |
