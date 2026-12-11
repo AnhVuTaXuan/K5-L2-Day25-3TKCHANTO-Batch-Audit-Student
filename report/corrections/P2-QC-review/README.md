@@ -1,3 +1,9 @@
+# Bản tổng hợp cuối
+
+Bắt đầu từ [FINAL-REPORT.md](FINAL-REPORT.md): báo cáo hiện hành, QC60/60, phụ lục3vai và các mục còn cần xác nhận. Đây là báo cáo tổng hợp hoàn thiện theo nguồn, chưa phải biên bản nhóm/Coach duyệt toàn bộ bài. Các phần bên dưới giữ để truy vết lịch sử.
+
+---
+
 # Đã kiểm đủ 9 dòng QC còn thiếu — trạng thái hiện hành
 
 Đã chấm đủ 9 dòng trên đúng nhãn sau xóa E/F/G: 1 OK, 2 E3 nhẹ, 3 E6 chính, 2 E1 chính và 1 E8 nhẹ. Bộ qc.csv hiện có đủ 60/60 dòng mã/mức hợp lệ, đúng seed 3TKCHANTO và hash từng lô; pending-current-qc.csv không còn dòng chờ. Đây là 60 dòng đã chấm, không phải 60 box đúng hoặc sáu lô đã được Release. Các giới hạn quan sát còn ghi trong từng note.

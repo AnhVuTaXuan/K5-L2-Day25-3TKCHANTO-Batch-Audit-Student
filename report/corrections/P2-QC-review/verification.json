@@ -20,6 +20,7 @@
     "box-id-map.csv": "923de8805e04a49fd510fe938002f4dd6c63864af818c9701fddc7d598c9f1ec",
     "ego-heading-evidence.json": "b58f7fc36c1032521fa57f4d051a52d2a0e7beef0ca40a6b9916adbf4da2a7ed",
     "eight-pass2-provenance.csv": "bc251c2c31d023d6535d5b43fa602a4fbe117bc4a95669378449518eb860ca60",
+    "FINAL-REPORT.md": "b29ebe831470adfde7d8718cf9da751d67d0dbaf1fbe2c3ad71ee52886390909",
     "fix_log.csv": "1562122255ca33f6848cf00739a7192c573818aa9d761a0e6488ce49fd6839fd",
     "flags.csv": "6f6b2b204d87445536bd4cf15190297e6a0dd9a9d770704ca16b99708e90bc14",
     "lo3_fixed.json": "90b29eff15067477434ac75da8270c425b6213709c18b494b16c89737499ec87",
@@ -31,7 +32,22 @@
     "pending-current-qc.csv": "1fa61c216df9acdc137dbe88abb795d9e24487a2525d09f605728c730fed1d7d",
     "prior-qc-provenance.csv": "d8279e4ff2dd9a2d8101b5da2377852cc97f6cbad786d206497a2c4a892645cd",
     "qc.csv": "cab5385b5d33b475d199b22178b3d769e10eff6b8836e45a32b3b70393157b04",
-    "README.md": "d1fe57b9b9976b090a0524b7bc0ddbc6b3bd6a251464e32256bde5006eaa14c3"
+    "README.md": "6e23857dfc6f1a414efc97dc263d2697f01664add9a1b1ca93ebf6424f445736",
+    "final/03058_TranAnhVan.md": "36c39d1d8cc8107644cd008bdd79f59b3b0df66addf137c41708b6d8ca4e8b78",
+    "final/03129_DinhHuuMinh.md": "1cc4c8ff20b7ee347df4f10a675360c8a9092ac0168c06c4f8519359b4fc05af",
+    "final/03173_TaXuanAnhVu.md": "74f433914c3331fde445e17facc4d310d6501b21ea374b91352442a332b5faa4",
+    "final/acceptance-evidence.csv": "32ebbd574a0126316f5ca26b31f9f14499e00833f3d03e9e84a73a3662b4505b",
+    "final/all-historical-qc-differences.csv": "188a616a9260d0788b13c8b5a1eec6edb1b808a8beccb5fbfab6943bb7698e32",
+    "final/audit-event-ledger.csv": "794514c1daff80d2b085c2483c4285f899cb9bedfa206a81b0a813ebea388be5",
+    "final/final-checks.json": "f6d6ecb51444259c35057f9f42732311c4840295b725002d6e65a1b6e2ac9a7c",
+    "final/lot-assessment.csv": "9b95016d4d857a16a7d65461219fe0cde1e9ba8ddca166543121bf104a7117c3",
+    "final/lot-assessment.json": "94ca56a34fed676ab25881d24c50d2d3395f6a408083a721060d07a5392264ef",
+    "final/OPEN-ITEMS.md": "63e2641144d0b71e0ea53060b11b05d0b19fc95e1cc43ecb5e12c85fa1934a80",
+    "final/P3-19-historical-events.csv": "7a15f500b4e0ed52e531e7e1670e66b8bb59aa542c1bad92673d3232f187957a",
+    "final/P3-historical-qc-differences.csv": "0b871525fdfe79254f8d007260a8ec40a1908919debe04bfcb15d3c1f7acf555",
+    "final/qc-summary.json": "27fac3df15047ce3f596ef9901e7b120a7301cb18249e3235c4af6be66c5b3de",
+    "final/source-index.csv": "59b71e64bb06090b299258dfb2ed7d0c35db64c703064a1cfe5b7de6c26bc279",
+    "final/TIN-NHAN-BAN-GIAO.txt": "4c6b60f039261116c092845f1b3783ed22f0847d1e0e7fb9a92936a9ce5e5587"
   },
   "review9_examined": 9,
   "review9_new_grades": 9,
@@ -43,5 +59,9 @@
     "E1": 2
   },
   "no_label_changes_in_review9": true,
-  "verdict": "NO_AUTOMATIC_RELEASE_CLAIM"
+  "verdict": "NO_AUTOMATIC_RELEASE_CLAIM",
+  "final_report": "FINAL-REPORT.md",
+  "final_report_complete_with_documented_unknowns": true,
+  "group_ratified": false,
+  "coach_accepted_correction": false
 }

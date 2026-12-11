@@ -1,3 +1,5 @@
+> **Đính chính hiện hành:** xem [báo cáo bổ sung](../corrections/P2-QC-review/final/03129_DinhHuuMinh.md). QC đã đủ 60 dòng; phán quyết trong gói bổ sung là đề xuất chưa được nhóm/Coach xác nhận. Coach không công bố đáp án T7 theo Minh. Nội dung bên dưới giữ nguyên ghi chép tại bản nộp cũ để truy vết, không dùng thay trạng thái hiện hành.
+
 # Phiếu cá nhân Day25 — Đinh Hữu Minh
 
 Nhóm 3TKCHANTO; vai P2; mã nộp 03129; MSSV đầy đủ 2A202603129. Đã áp dụng các gói Minh duyệt F1–F4. Đã kiểm số liệu lo6 và chấm21 dòng QC lo3/lo4 trên phiên bản hiện có; còn hai lượt xem lo6 sau đối chiếu ngân sách, chốt nhãn/QC nhóm và đối chiếu T7.

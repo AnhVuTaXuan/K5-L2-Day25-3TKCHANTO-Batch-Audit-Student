@@ -1,0 +1,5 @@
+Vũ/Văn ơi, Minh đã tổng hợp xong báo cáo đính chính và phụ lục cả 3 vai, QC đủ 60/60 dòng đúng seed/hash. Nhãn hiện lo3=182, lo4=165, lo6=189;9 phép xóa bổ sung đã được duyệt, C/D giữ lại. Script hiện393 cờ, chỉ lo3 còn proxy L-YAW; đủQC không có nghĩa mọi box đúng.
+
+Nhờ Vũ xác nhận nguồn 8 sự kiện lo1 gắnP2; nhờ cả hai đối chiếu nguồn T4 hậu kiểm lo4 sau scale và lo6 −0,50m. Hồ sơ P3 hiện chứng minh −0,54m, không thay phiên bản cuối. Audit hợp47 bản ghi chưa phải số lượt thực đã chốt; không nhận còn 12 hoặc1 lượt.
+
+Đề xuất nội dung là Release lo1/lo2/lo5, Hold lo3/lo4/lo6 kèm lý do; chưa phải quyết định cả nhóm/Coach. Coach không công bố đáp án T7 nên báo cáo dùng tự phản biện. Main/tags giữ nguyên; toàn bộ ở correction/p2-qc-review/report/corrections/P2-QC-review/FINAL-REPORT.md. Chỉ cần bổ sung nguồn còn thiếu và thống nhất cách tiếp nhận sau khóa, không làm lại toàn bộ.

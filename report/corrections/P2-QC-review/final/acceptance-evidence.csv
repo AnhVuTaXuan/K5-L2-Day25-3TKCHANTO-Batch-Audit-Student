@@ -1,0 +1,8 @@
+item,status,source,finding
+lo4_scale_numeric,VERIFIED_ARITHMETIC,fe079d5:ket-qua/lo4_fixed.json vs data/lo4/prelabel.json; current survivor comparison,135 Car scaled1.14/1.17/1.17 keep-base in locked file; after5 approved deletions lo4=165. Not T4 visual acceptance.
+lo4_T4_after_scale,NOT_VERIFIED,fe079d5:ket-qua/fix_log.csv rechecked=N; audit no lo4 after-scale T4; P3 source review,No matching source for2 other boxes after scale. Original pp405 camera evidence is before scale.
+lo6_P3_UI_minus054,HISTORICALLY_DOCUMENTED_OTHER_VERSION,d84b816:docs/P3-handoff.md; audit pp918/s01f56:p6 and pp500/s05f41:p7; task2830649/job4818338,2 UI after-fix records at -0.54m; no new UI visit in this report.
+lo6_T4_minus050,NOT_VERIFIED,fe079d5:ket-qua/fix_log.csv rechecked=N; P1 audit pp996/185 diagnosis and pp918 yaw; P3 evidence ledger,"No2 independent after-fix height acceptance events tied to -0.50m. Numeric -0.54→-0.50 adds0.04m, not a new visual review."
+current_QC,VERIFIED_SAMPLE_AND_COMPLETE_GRADES,qc.csv; new-14/new-11/new-9-review.csv; prior-qc-provenance.csv,60 rows exact seed/hash; new observations and carried unchanged-object reviews distinguished. Does not replace T4.
+T7,ANSWER_NOT_PUBLISHED_USER_CONFIRMED,Minh explicit chat reply: coach khong cong bo dap an,"Use self-reflection, no Gold comparison or invented defence."
+TK2_examples,PARTIALLY_SOURCED,d84b816/bd2cdb1:ket-qua/tickets/TK-2.md pp405; fe079d5 ticket examples pp255/726,Keep original pp405 evidence as before-scale example; two newer examples lack matched camera review source. Do not repeat as verified acceptance.

@@ -1,3 +1,5 @@
+> **Đính chính hiện hành:** xem [báo cáo bổ sung](../corrections/P2-QC-review/final/03058_TranAnhVan.md). QC đã đủ 60 dòng; phán quyết trong gói bổ sung là đề xuất chưa được nhóm/Coach xác nhận. Coach không công bố đáp án T7 theo Minh. Nội dung bên dưới giữ nguyên ghi chép tại bản nộp cũ để truy vết, không dùng thay trạng thái hiện hành.
+
 # Phiếu cá nhân Day25 — Trần Anh Văn
 
 Nhóm **3TKCHANTO** · vai **P3** · mã nộp **03058** · MSSV đầy đủ **2A202603058**.

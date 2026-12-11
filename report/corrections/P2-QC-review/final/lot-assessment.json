@@ -1,0 +1,85 @@
+{
+  "group": "3TKCHANTO",
+  "status": "SUPPLEMENTAL_PROPOSAL_NOT_OFFICIAL_VERDICT_REVISION",
+  "baseline": "852f5b5fc7c3623d68d51bfda52e6ed8d9d866a8",
+  "lots": [
+    {
+      "lot": "lo1",
+      "final_file": "ket-qua/lo1_fixed.json",
+      "boxes": 220,
+      "qc_n": 10,
+      "qc_codes": "{\"OK\": 4, \"E6\": 6}",
+      "qc_reviewers": "{\"P1\": 10}",
+      "batch_types": "L-NONE",
+      "proposed_verdict": "Release",
+      "root_cause": "model",
+      "approval_status": "PROPOSAL_NOT_GROUP_OR_COACH_RATIFIED",
+      "reason": "Đề xuất về nội dung nhãn: L-XY đã xử lý, script L-NONE; E6 còn rải như nhiều lô. Giữ lỗi lẻ/ticket và giới hạn class p32; 10 dòng QC kế thừa nguồn P1, không nhận mới kiểm độc lập."
+    },
+    {
+      "lot": "lo2",
+      "final_file": "ket-qua/lo2_fixed.json",
+      "boxes": 145,
+      "qc_n": 9,
+      "qc_codes": "{\"E7\": 2, \"OK\": 4, \"E3\": 1, \"E2\": 2}",
+      "qc_reviewers": "{\"P1\": 9}",
+      "batch_types": "L-NONE",
+      "proposed_verdict": "Release",
+      "root_cause": "nhãn",
+      "approval_status": "PROPOSAL_NOT_GROUP_OR_COACH_RATIFIED",
+      "reason": "L-NONE; E7/E2 còn lẻ, không có độ lệch cả lô được xác nhận. 9 dòng QC giữ nguồn P1; đề xuất không thay xác nhận phương pháp/người kiểm."
+    },
+    {
+      "lot": "lo3",
+      "final_file": "report/corrections/P2-QC-review/lo3_fixed.json",
+      "boxes": 182,
+      "qc_n": 12,
+      "qc_codes": "{\"OK\": 3, \"E3\": 3, \"E1\": 1, \"E6\": 4, \"E8\": 1}",
+      "qc_reviewers": "{\"P2\": 12}",
+      "batch_types": "L-YAW",
+      "proposed_verdict": "Hold",
+      "root_cause": "model",
+      "approval_status": "PROPOSAL_NOT_GROUP_OR_COACH_RATIFIED",
+      "reason": "Proxy L-YAW còn 6/16 cặp=37,5%; một E1 trong QC không đủ suy xoay mọi Cyclist hoặc bác toàn bộ cảnh báo. Căn cứ lỗi cả lô còn mơ hồ, áp nhánh Hold của README."
+    },
+    {
+      "lot": "lo4",
+      "final_file": "report/corrections/P2-QC-review/lo4_fixed.json",
+      "boxes": 165,
+      "qc_n": 10,
+      "qc_codes": "{\"E8\": 3, \"E6\": 3, \"E3\": 3, \"OK\": 1}",
+      "qc_reviewers": "{\"P2\": 10}",
+      "batch_types": "L-NONE",
+      "proposed_verdict": "Hold",
+      "root_cause": "quy trình",
+      "approval_status": "PROPOSAL_NOT_GROUP_OR_COACH_RATIFIED",
+      "reason": "L-SIZE đã hết về số học, QC còn E3/E6/E8. Thiếu nguồn hai lượt T4 nghiệm thu sau scale; QC T6 không thay nghiệm thu đó. Hold là đề xuất do thiếu chuỗi xác minh, không vì mẫu QC thiếu."
+    },
+    {
+      "lot": "lo5",
+      "final_file": "ket-qua/lo5_fixed.json",
+      "boxes": 181,
+      "qc_n": 9,
+      "qc_codes": "{\"E8\": 3, \"E6\": 5, \"OK\": 1}",
+      "qc_reviewers": "{\"P3\": 8, \"P2\": 1}",
+      "batch_types": "L-NONE",
+      "proposed_verdict": "Release",
+      "root_cause": "model",
+      "approval_status": "PROPOSAL_NOT_GROUP_OR_COACH_RATIFIED",
+      "reason": "L-NONE; E6 có trong nhiều lô và camera gắn cây/bụi, hỗ trợ lỗi model chung. Đề xuất Release kèm ticket lỗi model và lỗi box tồn dư; không gọi các box E6 là OK."
+    },
+    {
+      "lot": "lo6",
+      "final_file": "report/corrections/P2-QC-review/lo6_fixed.json",
+      "boxes": 189,
+      "qc_n": 10,
+      "qc_codes": "{\"OK\": 1, \"E8\": 1, \"E1\": 2, \"E6\": 6}",
+      "qc_reviewers": "{\"P2\": 10}",
+      "batch_types": "L-NONE",
+      "proposed_verdict": "Hold",
+      "root_cause": "quy trình",
+      "approval_status": "PROPOSAL_NOT_GROUP_OR_COACH_RATIFIED",
+      "reason": "Bản hiện hành L-NONE, QC còn E1 ego/E6/E8; thiếu nguồn T4 hậu kiểm độc lập đúng bản -0,50 m. Hai lượt UI của P3 thuộc -0,54 m; không dùng thay phiên bản cuối."
+    }
+  ]
+}

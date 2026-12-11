@@ -1,3 +1,5 @@
+> **Đính chính hiện hành:** xem [báo cáo bổ sung](../corrections/P2-QC-review/FINAL-REPORT.md). QC đã đủ 60 dòng; phán quyết trong gói bổ sung là đề xuất chưa được nhóm/Coach xác nhận. Coach không công bố đáp án T7 theo Minh. Nội dung bên dưới giữ nguyên ghi chép tại bản nộp cũ để truy vết, không dùng thay trạng thái hiện hành.
+
 # Báo cáo nhóm · Day 25
 
 - **Mã nhóm và level:** `3TKCHANTO` · `K5-L2`

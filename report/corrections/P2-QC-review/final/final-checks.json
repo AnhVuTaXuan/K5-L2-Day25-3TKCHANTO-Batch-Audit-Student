@@ -1,0 +1,139 @@
+{
+  "source_commit": "852f5b5fc7c3623d68d51bfda52e6ed8d9d866a8",
+  "tags": {
+    "lock-d25": "013af48f42c5bdf2eed9b9b225442bbfc674964c",
+    "submit-d25": "fe079d5114d267d80f805893029f14b6f11b090e"
+  },
+  "qc_sample_exact": true,
+  "qc_valid": 60,
+  "per_lot_minimum8": true,
+  "qc_stats": {
+    "lo1": {
+      "boxes": 220,
+      "n": 10,
+      "codes": {
+        "OK": 4,
+        "E6": 6
+      },
+      "levels": {
+        "": 4,
+        "chinh": 3,
+        "nhe": 3
+      },
+      "reviewers": {
+        "P1": 10
+      }
+    },
+    "lo2": {
+      "boxes": 145,
+      "n": 9,
+      "codes": {
+        "E7": 2,
+        "OK": 4,
+        "E3": 1,
+        "E2": 2
+      },
+      "levels": {
+        "chinh": 4,
+        "": 4,
+        "nhe": 1
+      },
+      "reviewers": {
+        "P1": 9
+      }
+    },
+    "lo3": {
+      "boxes": 182,
+      "n": 12,
+      "codes": {
+        "OK": 3,
+        "E3": 3,
+        "E1": 1,
+        "E6": 4,
+        "E8": 1
+      },
+      "levels": {
+        "": 3,
+        "nhe": 4,
+        "chinh": 5
+      },
+      "reviewers": {
+        "P2": 12
+      }
+    },
+    "lo4": {
+      "boxes": 165,
+      "n": 10,
+      "codes": {
+        "E8": 3,
+        "E6": 3,
+        "E3": 3,
+        "OK": 1
+      },
+      "levels": {
+        "nhe": 6,
+        "chinh": 3,
+        "": 1
+      },
+      "reviewers": {
+        "P2": 10
+      }
+    },
+    "lo5": {
+      "boxes": 181,
+      "n": 9,
+      "codes": {
+        "E8": 3,
+        "E6": 5,
+        "OK": 1
+      },
+      "levels": {
+        "nhe": 3,
+        "chinh": 5,
+        "": 1
+      },
+      "reviewers": {
+        "P3": 8,
+        "P2": 1
+      }
+    },
+    "lo6": {
+      "boxes": 189,
+      "n": 10,
+      "codes": {
+        "OK": 1,
+        "E8": 1,
+        "E1": 2,
+        "E6": 6
+      },
+      "levels": {
+        "": 1,
+        "nhe": 1,
+        "chinh": 8
+      },
+      "reviewers": {
+        "P2": 10
+      }
+    }
+  },
+  "recomputed_flag_count": 393,
+  "batch_report_exact": true,
+  "flags_csv_exact": true,
+  "approved_drops_verified": 9,
+  "survivor_objects_unchanged": true,
+  "audit_union_rows": 47,
+  "P3_rows_recovered": 19,
+  "unverified_P2_events": 8,
+  "historical_audit_blank_codes": 5,
+  "historical_qc_graded_changes": 28,
+  "new_T4_openings_this_report": 0,
+  "new_visual_reviews_this_report": 0,
+  "frozen_paths_unchanged": true,
+  "original_tags_unchanged": true,
+  "group_ratified": false,
+  "coach_accepted_correction": false,
+  "member_reports_with_3_exit_tickets": 3,
+  "legacy_member_and_group_report_bodies_preserved": true,
+  "markdown_links_checked": true,
+  "official_submission_gate_claimed_for_supplement": false
+}
