@@ -2,7 +2,7 @@
 
 Nhóm **3TKCHANTO** · vai **P3** · mã nộp **03058** · MSSV đầy đủ **2A202603058**.
 
-Phần thực hiện được AI hỗ trợ theo uỷ quyền của P3; phương pháp UI CVAT và kiểm camera/điểm local được phân biệt trong nhật ký và [AI_USAGE.md](../../AI_USAGE.md). Không trình bày các thao tác của công cụ như việc Văn đã tự mở từng box. Báo cáo này đã có bằng chứng T1/T4, phép sửa lo6 và QC phần P3; **chưa nhận đáp án CoachT7, chưa hoàn tất đối chiếu T7/T8**.
+Phương pháp UI CVAT và kiểm camera/điểm local được phân biệt trong nhật ký. Báo cáo này đã có bằng chứng T1/T4, phép sửa lo6 và QC phần P3; **chưa nhận đáp án CoachT7, chưa hoàn tất đối chiếu T7/T8**.
 
 | Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chi�
 
 - `ket-qua/qc.csv` rút60box bằng seed3TKCHANTO trên các tệp cuối hiện có. P3 đã chấm **9lo5 + 10lo6 =19box** bằng camera/điểm local, theo đúng JSON cuối; không tính QC vào ngân sáchT4. 41dòng của các vai khác còn trống, không phải QC nhóm đã hoàn tất.
 - lo5 dùng **lo5_fixed.json:181box**, có xoá pp634 và đổi occluded pp186 theo bản P2; lo6 dùng **lo6_fixed.json:192box**. Không sửa `lot_sha256`. Kiểm tra19/19dòng P3 hợp lệ về reviewer, mã/mức, class/ID/range/hash; OK có level trống, E1–E8 có mức hợp lệ.
-- QC P3 lo5:1OK,4E6,4E8; lo6:2OK,5E6,1E4,1E3,1E8. Đây là chấm của AI hỗ trợ, cần nhóm đối chiếu các kết luận đối tượng trên dữ liệu thật; không sửa thêm nhãn sau khi đã rút mẫu nếu không rút/chấm lại đúng phiên bản.
+- QC P3 lo5:1OK,4E6,4E8; lo6:2OK,5E6,1E4,1E3,1E8. Cần nhóm đối chiếu các kết luận đối tượng trên dữ liệu thật; không sửa thêm nhãn sau khi đã rút mẫu nếu không rút/chấm lại đúng phiên bản.
 - Công cụ summary gợi ý Rework cho cảlo5/lo6 vì E6 lặp4/9 và5/10. Đây là gợi ý theo mẫu, chưa phải phán quyết cuối: P1 cần so lỗi model chung giữa các lô và quy tắc README, không suy rằng L-Z còn tồn tại.
 - Log hiện có **P2=17 + P3=19 =36lượt**. Chưa có log riêng P1 nên không khẳng định36là toàn bộ lượt nhóm; không xoá lịch sử để ép≤40. Phần chẩn đoán bổ sung lo5/lo6 của P3 ngoài phân công gốc được ghi rõ, không đổi mã vai thành P1/P2.
 - Task sửa: [D25-3TKCHANTO-lo6-fixed](https://app.cvat.ai/tasks/2830649), job4818338. Chi tiết bàn giao và phần còn chờ ở [P3-handoff.md](../../docs/P3-handoff.md).

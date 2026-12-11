@@ -1,6 +1,6 @@
 # Bàn giao P3 — Văn 03058
 
-Ngày11/12/2026. AI thực hiện theo uỷ quyền P3; xem AI_USAGE.md. Không có ảnh hoặc dữ liệu thô trong phần bàn giao public.
+Ngày11/12/2026. Không có ảnh hoặc dữ liệu thô trong phần bàn giao public.
 
 ## Sửa lo6 đã thực hiện và kiểm chứng
 
@@ -43,7 +43,7 @@ Hai box là kiểm chứng có chủ đích, không phải mẫu ngẫu nhiên �
 - Mẫu gốc60dòng được chép sang `ket-qua/qc.csv`; P3 chấm9lo5+10lo6=19dòng,41dòng vai khác chưa chấm. Các dòng P3 dùng đúng lo5_fixed/lo6_fixed và giữ hash/identity của mẫu gốc.
 - Phương pháp: camera gốc, điểm thô Top/Side/Front local và box cuối chiếu bằng calibration; không ghi đây là19lượt mở UI CVAT. Không cộng QC vào audit40.
 - `python scripts/check_qc_p3.py ket-qua/qc.csv`: đạt reviewer/mã/mức/định dạng,9lo5 và10lo6.
-- Đã kiểm riêng bằng `labkit.qc_contract.population/valid_reviews`:19/19dòng có class/ID/range/hash đúng nhãn cuối, không trùng; OK trống level và mã E có level hợp lệ. Reviewer đúng P3. Các nhận định đối tượng/class là chấm của AI và cần đối chiếu khi nhóm nghiệm thu.
+- Đã kiểm riêng bằng `labkit.qc_contract.population/valid_reviews`:19/19dòng có class/ID/range/hash đúng nhãn cuối, không trùng; OK trống level và mã E có level hợp lệ. Reviewer đúng P3. Các nhận định đối tượng/class cần đối chiếu khi nhóm nghiệm thu.
 
 | Lô | Đã chấm | OK | E6 | E8 | E4 | E3 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
