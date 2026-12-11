@@ -1,5 +1,6 @@
 # Đóng góp T5 của P2 cho báo cáo lỗi model
 
+> Bảng T4 dưới đây là phần P2 trước bàn giao P3. QC mới 21box lo3/lo4 và kiểm lo6 ở [P2-QC-after-P3.md](P2-QC-after-P3.md); không trộn các bộ đếm.
 P1 có thể ghép các mục dưới đây vào model_defect_report.md theo mẫu của đề. Đây là phần bằng chứng P2, không thay kết luận của P1/P3 hoặc báo cáo QC nhóm. TK-1 là L-XY lo1; TK-3 là E6 cây lo5; TK-4 là E8 che khuất lo5. Giữ TK-2 cho phần lo4 dự kiến của P3 theo phân công trước đó.
 
 ## 1. Tóm tắt

@@ -1,40 +1,31 @@
 # Bàn giao P2 hiện hành
 
-Cập nhật ngày11/12/2026. Đã áp dụng các gói Minh duyệt F1–F4 vào ket-qua/lo1_fixed.json, lo2_fixed.json, lo5_fixed.json và đồng bộ bản sao CVAT48/49/50. Chi tiết tham số, hash và đổi pN ở [P2-applied-fixes.md](P2-applied-fixes.md). Các ảnh/điểm chỉ lưu local.
+Cập nhật sau khi nhận main d84b816 của P3. Kết quả mới nhất ở [P2-QC-after-P3.md](P2-QC-after-P3.md); lịch sử sửa F1–F4, hash và đổi pN ở [P2-applied-fixes.md](P2-applied-fixes.md).
 
-## Đã hoàn thành với dữ liệu hiện có
+## Phần vừa làm thêm
 
-- Giữ task gốc lo3/lo4, đọc báo cáo vòng1, tái lập kết quả P1 đủ6 lô. Kiểm API mới nhất:task46 có183 box, task47 có170 box; geometry, class, occluded, pp_id vẫn khớp nguồn. Đây là kiểm số liệu, không ghi thêm lượt mở box hoặc kết luận chưa ai từng xem.
-- lo1:142 Car dịch(-0,4; +0,3)m;78 box lớp khác giữ nguyên. Hai box khác sau sửa tăng footprint533→951 và76→506. Riêng s05f39:p32 pp_id931 hạ thêm0,7725m; đáy gần trùng nền ước lượng, E2 đã hết. Class vẫn Car, chưa xác nhận độc lập do che khuất.
-- lo2:ego s05f28:p26 Truck→Car, hình học giữ nguyên; Pedestrian s03f33:p10 OK theo mặt vỉa hè.
-- lo5:xóa box cây nguồn s01f40:p29 pp_id634,182→181 box; bật occluded cho s02f33:p11 pp_id186. E3 phụ W1,6548m chưa sửa; pN sau xóa đã có bảng đổi.
-- Script509 flags so516gốc; lo1/lo2/lo5 L-NONE. lo3 L-YAW, lo4 L-SIZE, lo6 L-Z+L-YAW vẫn dùng nhãn nguồn do chưa có bản cuối khác.
-- T5 có TK-1, TK-3, TK-4 cho ba vấn đề khác nhau. TK-2 giữ cho lo4 của P3 theo phân công trước. Đã có bảng12 box từng có lỗi chính theo class×cự ly×lô, và so sánh Day24 tại [P2-T5-contribution.md](P2-T5-contribution.md), để P1 ghép model_defect_report.md.
-- Phiếu cá nhân03129_DinhHuuMinh.md đủ sáu dòng và ba exit ticket theo dữ liệu hiện có; T7 để chờ đáp án thật. Checkpoint audit đạt cấu trúc. Không sửa bộ chấm, không tạo tag khóa/nộp.
+- Kiểm độc lập lo6_fixed:192 box chỉ giảmz0,54m, không đổi trường khác. Median Car−0,02215m/Cyclist+0,01467m khớp P3; chạy lại450cờ và báo cáo JSON khớp main. Không sửa thêm lo6 hoặc nhận lượt UI của P3 là lượt P2.
+- Chấm21 dòng QC P2 trên mẫu hiện có:11lo3+10lo4. Mẫu đúng seed3TKCHANTO và hash của nguồn lo3/lo4. Camera/điểm local, phép chiếu calibration; không mở UI hoặc tăng lượtT4.
+- lo3:2OK,1E1,2E3,1E4,4E6,1E8. lo4:6E3,3E6,1E8. Một E1 rõ ở lo3/s03f45:p2 pp277 chưa đủ suy xoay cả lớp. Năm E3chinh lo4 cho xe thật co nhỏ, cần nhóm chốt phương án sửa.
+- Giữ nguyên mã/mức/identity/hash và nhận xét P3, ngoài bỏ cụm khai báo lặp khỏi note. Cả40 dòng đã chấm(P2=21, P3=19) hợp lệ canonical;20 dòng lo1/lo2 của P1 còn trống. QC lo3/lo4 phải rút/chấm lại nếu nhãn thay đổi.
 
-## Ngân sách và giới hạn
+## Nhãn và hồ sơ đã bàn giao trước
 
-Audit P2 có17 sự kiện,14 box nguồn khác nhau;9 dòng fixedY cho7 box lỗi nguồn khác nhau. fix_log6 dòng; hai dòng dx/dy áp cùng142 Car, không cộng thành284 box. Lượt mở lại vẫn được tính. Lần hoàn thiện T5/bàn giao này không mở thêm box hoặc sửa nhãn.
+lo1 dịch142 Car(-0,4; +0,3)m và hạ riêng s05f39:p32 thêm0,7725m, hếtE2; classp32 còn cần xác nhận. lo2 egoTruck→Car. lo5 xóa box câypp634 và bậtoccluded pp186; cònE3phụ chiều rộng. File và bản sao CVAT48/49/50 đã khớp. Task gốc lo3/lo4 là46/47; API kiểm183/170 box khớp nguồn ở lượt trước. T5 cóTK-1, TK-2(P3), TK-3, TK-4; đóng góp P2 ở docs/P2-T5-contribution.md. Phiếu03129_DinhHuuMinh.md đã cập nhật QC, bộchấm giữ nguyên.
 
-Nếu P3 chưa kiểm trùng phần lo1 mà P2 thay và không có dự phòng khác, phân bổ34+6phát sinh=40. Chưa có audit P1/P3 để xác nhận tổng thật; phải gộp trước khi mở thêmT4. Các ca xem camera/điểm local và kiểm API đã được mô tả đúng phương pháp; chưa có QC hoặc quyết định Release.
+## Phần chưa thể chốt
 
-## Phần cần nhận để tiếp tục
-
-| Cần nhận | P2 sẽ làm |
-| --- | --- |
-| Bản cuối lo6, nếu sửa thì lo6_fixed.json; fix_log và IDbox đã dùng chẩn đoán | Xác minh ít nhất2 box khác sau sửa, khi ngân sách đã được đối chiếu. So với median base−ground Car+0,51785m/Cyclist+0,55467m bản gốc. |
-| Kết luận cuối lo3/lo4, lo4_fixed.json nếu sửa; final_file vàqc.csv được rút từ đủ6 nhãn cuối | QC lo3/lo4 reviewerP2, đúng lot_sha256; không lấy nhãn gốc thay bản cuối chưa bàn giao. |
-| Audit P1/P3 và lượt dự phòng đã dùng | Gộp tổng thật, tính cả lượt trùng, không xóa lịch sử để ép≤40. |
-| Đáp ánCoachT7 | Câu tự đối chiếu vàslide4; không sửa diagnosis đã khóa. |
-
-Sau khi chốt đủ nhãn cuối, P1 rút mẫu đúngseed3TKCHANTO bằng scripts/qc_sample.py draw data --group 3TKCHANTO --fixed ket-qua --out ket-qua/qc.csv. P2 điền các dòng lo3/lo4, giữ lot_sha256 và dùng scripts/check_qc_p2.py để soát hình thức; rồi nhóm tổng hợp QC với --data data --fixed ket-qua. Chưa chạy rút mẫu trong lần này vì chưa chốt lo3/lo4/lo6.
+- **Vòng3 lo6 của P2:** đã kiểm số liệu192 box; chưa mở hai box khác với mẫu chẩn đoán vì main có36 lượt nhưng thiếu logP1. P3 đã kiểm UI hai box theo bàn giao của P3, không ghi thành P2 đã xem. Đã hỏi số lượt P1 để đối chiếu trước thao tác tiếp.
+- **QC cuối:**21 dòng P2 dùng đúng phiên bản hiện có, nhưng lo3/lo4 chưa được nhóm chốt. Nếu lo4 sửa, không giữ mẫu/hash cũ. Chờ20 dòng lo1/lo2 của P1 và quyết định sáu lô.
+- **Audit nhóm:**36 lượt ghi trong repo(P2=17, P3=19), chưa phải tổng thật nếu P1 có mở chưa ghi. Còn5 dòng P3 trống mã, không tự điềnOK. Không mở thêmT4 trong lần này.
+- **T7–T8:** chưa có đáp án Coach; không bịa câu tự đối chiếu hoặc phán quyết. model_defect_report.md, decision.md, diagnosis.json, slide/tag do P1 tổng hợp, chưa hoàn thành thay nhóm.
 
 ## Tin nhắn copy gửi nhóm
 
-Minh (P2–03129) bàn giao bản mới nhất, anh em git pull trước khi gộp:
+Minh (P2–03129) đã nhận main của Văn và làm tiếp:
 
-1. Nhãn đã duyệt ở ket-qua:lo1 dịch riêng142 Car(-0,4; +0,3)m; riêng s05f39:p32 pp_id931 hạ thêm0,7725m, hết E2. lo2 ego s05f28:p26 Truck→Car. lo5 bỏ box cây pp_id634 và bật occluded cho pp_id186. Đã đồng bộ và đọc lại bản sao CVAT48/49/50 khớp file.
-2. Script đủ6 lô còn509 flags so516gốc; lo1/lo2/lo5 L-NONE. Class của lo1 p32 vẫn cần xác nhận độc lập; lo5 còn E3phụ chiều rộng. ChưaQC/Release. Hashlo1 đã đổi sau hạz, pN lo5 đã đổi sau xóa—dùng nhãn cuối để rút QC.
-3. Audit P2=17 sự kiện, fix_log6 dòng; chưa có logP1/P3 nên chưa chốt tổng≤40. Lần này không mở thêm box. P3 tránh kiểm trùng hai ca lo1 mà P2 đã kiểm sau sửa.
-4. T5 đã có TK-1, TK-3, TK-4; giữ TK-2 cho lo4 của Văn. Bảng class×cự ly×lô và so sánh Day24 ở docs/P2-T5-contribution.md để Vũ ghép model_defect_report.md. Phiếu03129_DinhHuuMinh.md và3 exit ticket đã cập nhật; checkpoint audit đạt cấu trúc.
-5. Để hoàn tất P2, cần bản cuối lo6+fix_log+IDbox chẩn đoán; nhãn cuối lo3/lo4+qc.csv đúnghash; audit P1/P3; đáp ánT7. Hai task gốc lo3/lo4 trên máy Minh vẫn khớp nguồn, không có sửa mới để xuất. Bàn giao và hướng dẫn tiếp nhận ở docs/P2-final-handoff.md.
+1. Kiểm độc lập lo6_fixed: đủ 192 box, chỉ hạ z 0,54 m. Chạy lại đủ 6 lô còn 450 cờ, báo cáo khớp; lo6 hết L-Z, còn proxy yaw, chưa tự xoay.
+2. Đã chấm 21 dòng QC P2 (11 lo3 + 10 lo4), đúng mẫu seed 3TKCHANTO và hash hiện có. lo3: 2 OK / 1 E1 / 2 E3 / 1 E4 / 4 E6 / 1 E8; lo4: 6 E3 / 3 E6 / 1 E8. Ca E1 lo3 s03f45:p2 rõ hướng đầu scooter, chưa đủ suy xoay cả lớp. Không sửa nhãn lúc chấm QC.
+3. Giữ điểm chấm P3; hiện 40/60 dòng hợp lệ, còn 20 QC lo1/lo2 của P1. lo3/lo4 chưa chốt: nếu sửa tiếp phải rút/chấm lại; mọi hash/identity đang giữ nguyên. Gợi ý Rework tự động chưa phải quyết định nhóm.
+4. Audit vẫn 36 lượt (P2=17, P3=19), chưa có log P1; còn 5 dòng P3 trống mã. Cần gộp tổng trước hai lượt lo6 của P2; không ghi lượt UI P3 thành P2. QC lần này không làm tăng lượt T4.
+5. Nhờ nhóm chốt/sửa lo3/lo4, hoàn thiện 20 QC P1 và 5 mã audit còn trống, gửi log P1 cùng đáp án T7. Chi tiết tại docs/P2-QC-after-P3.md; phiếu và bàn giao P2 đã cập nhật. Chưa QC cuối/Release/tag khóa-nộp.
