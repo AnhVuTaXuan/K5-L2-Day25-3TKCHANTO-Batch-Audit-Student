@@ -1,6 +1,6 @@
 # P2 — tái kiểm PENDING và xác minh L-XY
 
-> Cập nhật hiện hành: [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện14sự kiện; hai PENDING lo2 đã phân loại. Hai lượt lo5 kiểm bằng file local, chưa mở UI CVAT. Các trạng thái khác bên dưới là lịch sử.
+> Gói sửa đã được Minh duyệt và áp dụng. Kết quả hiện hành: [P2-applied-fixes.md](P2-applied-fixes.md), bàn giao [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện16sự kiện. Các trạng thái đề xuất/chờ duyệt bên dưới là lịch sử trước lần áp dụng.
 ## Kết quả cập nhật
 
 - lo2 s03f33:p10 Pedestrian: **OK theo các tiêu chí đã kiểm**. Calibration dự báo người ở cam08 (u≈957,v≈496, depth≈11,21m). Cam08 cho thấy người thật đứng trên vỉa hè; side/biểu đồ điểm cục bộ cho nhiều mức nền. Mặt đỡ vỉa hè đã xác định trực quan có11điểm trong dải z[-1,52;-1,42], median=-1,45176m. Đáy box=-1,23005m, lệch+0,22171m, dưới ngưỡng E2 0,3m. LWH trong Bảng4.3. Giá trị ring4m +0,4807m dùng nền đường thấp hơn, không đủ để kết luận E2. Đây là đánh giá mặt đỡ thấy được, không suy toàn vùng lân cận là mặt phẳng.

@@ -1,5 +1,6 @@
 # Gói thay đổi P2 để duyệt một lần
 
+> Gói sửa đã được Minh duyệt và áp dụng. Kết quả hiện hành: [P2-applied-fixes.md](P2-applied-fixes.md), bàn giao [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện16sự kiện. Các trạng thái đề xuất/chờ duyệt bên dưới là lịch sử trước lần áp dụng.
 Chỉ là ứng viên local, chưa ghi final_file, chưa sửa CVAT và chưa được nghiệm thu. Minh duyệt nhận xét và phạm vi này một lần trước khi nhóm chốt nhãn cuối.
 
 | Mã | Thay đổi cụ thể | Kiểm đã thực hiện | Còn trước khi nghiệm thu |

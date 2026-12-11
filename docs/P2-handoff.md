@@ -1,6 +1,6 @@
 # P2 — phần chuẩn bị và bằng chứng cho nhóm Day 25
 
-> Cập nhật hiện hành: [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện14sự kiện; hai PENDING lo2 đã phân loại. Hai lượt lo5 kiểm bằng file local, chưa mở UI CVAT. Các trạng thái khác bên dưới là lịch sử.
+> Gói sửa đã được Minh duyệt và áp dụng. Kết quả hiện hành: [P2-applied-fixes.md](P2-applied-fixes.md), bàn giao [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện16sự kiện. Các trạng thái đề xuất/chờ duyệt bên dưới là lịch sử trước lần áp dụng.
 ## Việc đã làm
 
 - Máy P2 đã có hai task gốc lo3/lo4, owner và assignee ongbin123; task/job 46/45 và 47/46. 183 và 170 cuboid, hình học/pp_id khớp nguồn; 6 frame/task và 7 camera/frame.
@@ -97,7 +97,7 @@ Lo1 từ batch_report: above_ground_pts_base=30678, best_shift_pts=45707, gain=0
 
 ## Cập nhật mới nhất: P2 kiểm độc lập trên máy Minh
 
-Theo yêu cầu Minh không ngồi cùng P1, đã tạo hai REVIEW-COPY lo1 task48/job47 và lo2 task49/job48 từ JSON/cvat.zip gốc; không dùng task ID40/41 ở máy Minh. Sau Minh xác nhận Coach cho phép AI xem camera/3D, AI hỗ trợ P2 đã mở đúng 4+3 box; xem 3D và cam01/03/05, không khẳng định xem hết7camera. Chi tiết mới nhất ở [P2-independent-check.md](P2-independent-check.md), thay thế trạng thái chưa mở ở các mục chuẩn bị phía trên.
+Theo yêu cầu Minh không ngồi cùng P1, đã tạo hai REVIEW-COPY lo1 task48/job47 và lo2 task49/job48 từ JSON/cvat.zip gốc; không dùng task ID40/41 ở máy Minh. P2 đã mở đúng4+3box qua Browser Use; xem 3D và cam01/03/05, không khẳng định xem hết7camera. Chi tiết mới nhất ở [P2-independent-check.md](P2-independent-check.md), thay thế trạng thái chưa mở ở các mục chuẩn bị phía trên.
 
 ket-qua/audit_log.csv có 7 opened=Y, fixed=N; 5 cảnh báo E3 nhẹ theo cận nguyên bảng kích thước chờ Minh duyệt, 2 dòng PENDING để trống code/level. Đây là log chưa chốt, không phải 7 box đã QC đạt. Bộ đếm hiện có 7 lượt P2; phải gộp lượt P1/P3 trước khi tính ngân sách nhóm còn lại. Lo1 chưa đủ bằng chứng trực quan xác nhận L-XY; lo2 chưa đủ căn cứ kết luận cả mẫu đúng. Không chạy fix_lot hay ký Release từ kết quả này.
 

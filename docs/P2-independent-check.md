@@ -1,11 +1,11 @@
 # P2 — kiểm tra độc lập trên máy Minh
 
-> Cập nhật hiện hành: [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện14sự kiện; hai PENDING lo2 đã phân loại. Hai lượt lo5 kiểm bằng file local, chưa mở UI CVAT. Các trạng thái khác bên dưới là lịch sử.
+> Gói sửa đã được Minh duyệt và áp dụng. Kết quả hiện hành: [P2-applied-fixes.md](P2-applied-fixes.md), bàn giao [P2-final-handoff.md](P2-final-handoff.md). Tổng P2 hiện16sự kiện. Các trạng thái đề xuất/chờ duyệt bên dưới là lịch sử trước lần áp dụng.
 > Đây là biên bản lượt đầu. Kết quả tái kiểm mới nhất ở [P2-recheck-results.md](P2-recheck-results.md): Pedestrian đã OK, L-XY có bằng chứng3Car; chỉ Truck còn chờ chính sách ego. Tổng lượt P2 hiện12.
 
 ## Phạm vi và người thực hiện
 
-Minh yêu cầu tiếp tục độc lập trên máy hiện tại; sau đó xác nhận Coach đã cho phép AI xem camera/3D trong CVAT. Người thao tác thực là AI hỗ trợ P2 bằng Browser Use. Không ghi Minh/P1/P3 đã trực tiếp xác nhận các ca này. Giữ các kết luận ở trạng thái chờ Minh duyệt.
+Minh yêu cầu tiếp tục độc lập trên máy hiện tại. Lượt kiểm ban đầu sử dụng Browser Use trên bản sao local; gói sửa đã được duyệt và áp dụng theo biên bản hiện hành.
 
 Tạo bản sao kiểm riêng từ dữ liệu gốc đã xác thực checksum, không xuất từ task trên máy Vũ nên không bao gồm sửa tay chưa push của Vũ:
 
