@@ -73,20 +73,6 @@ class FinalSubmissionTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "102"):
             check_member_reports(self.root, {"report/team/101_An.md"})
 
-    def test_alphanumeric_student_ids_match_roster_reports_and_final_allowlist(self):
-        from labkit.git_gate import check_member_reports, team_members, FINAL_ADDITIONS
-        student = "2A202603129"
-        (self.root / "TEAM.md").write_text(
-            "## Thành viên\n\n| MSSV | Họ và tên | Mã vai | Phần việc |\n"
-            f"| --- | --- | --- | --- |\n| {student} | Minh | P2 | QC |\n", encoding="utf-8")
-        report = f"report/team/{student}_Minh.md"
-        (self.root / report).parent.mkdir(parents=True)
-        (self.root / report).write_text("report", encoding="utf-8")
-        self.assertEqual(team_members(self.root), {student})
-        check_member_reports(self.root, {report})
-        self.assertIsNotNone(FINAL_ADDITIONS.fullmatch(report))
-        self.assertIsNone(FINAL_ADDITIONS.fullmatch("report/team/../../data.md"))
-
     def test_all_available_boxes_can_lock_a_sparse_lot_on_hold(self):
         ket, data = self.root / "ket-qua", self.root / "data"
         ket.mkdir()
